@@ -70,7 +70,12 @@ git config --global user.email "ID+USERNAME@users.noreply.github.com"
 
 <!-- markdownlint-enable MD034 -->
 
+<details markdown class="show-me" open>
+<summary>Show me</summary>
+
 ![Example: configure git on Windows](images/configure_git.png)
+
+</details>
 
 ## 4. Verify Git Configuration
 
