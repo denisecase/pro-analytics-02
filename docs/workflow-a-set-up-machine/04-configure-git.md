@@ -25,7 +25,12 @@ without revealing a personal email.
 6. Copy the address ending in **users.noreply.github.com**.
    It is shown near the **Keep my email addresses private** setting.
 
+<details markdown class="show-me" open>
+<summary>Show me</summary>
+
 ![noreply email](images/configure-git-with-noreply-email.png)
+
+</details>
 
 ## 2. Open a NEW VS Code Terminal
 
@@ -80,7 +85,12 @@ The first should show the chosen name.
 The second should show an address ending in **users.noreply.github.com**.
 If not, repeat step 3.
 
+<details markdown class="show-me" open>
+<summary>Show me</summary>
+
 ![Example: verify git on Windows](images/verify_git.png)
+
+</details>
 
 <details markdown>
 <summary>Push rejected for exposing a private email?</summary>

@@ -4,6 +4,8 @@
 
 Linux distributions vary, so follow the
 vendor-recommended steps for your system.
+Linux support here is limited; this guide assumes
+comfort with installing software and solving problems independently.
 
 <details markdown>
 <summary>WHY?</summary>
