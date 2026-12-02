@@ -30,6 +30,7 @@ Windows users:
 - Read [Windows and WSL](../kafka/windows-wsl.md) first.
 - Open a new WSL terminal in VS Code.
 - For example, from the VS Code menu, select **Terminal / New Terminal**.
+  If **Terminal** is not visible, click the three dots (**...**).
 
 Run the following command:
 
@@ -44,6 +45,7 @@ All other users:
 
 - Open a new terminal in VS Code.
 - For example, from the VS Code menu, select **Terminal / New Terminal**.
+  If **Terminal** is not visible, click the three dots (**...**).
 
 ## Step 2. Rename Your Terminal Tab to kafka
 

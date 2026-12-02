@@ -27,6 +27,8 @@ Ensure only the **project repository folder** is open in VS Code.
 You may already have a VS Code terminal open. If not,
 open a VS Code terminal (e.g., using the VS Code menu
 **Terminal / New Terminal**).
+If **Terminal** is not visible, click the three dots (**...**).
+
 The terminal should open in the root project folder.
 
 ## Step 1. Run the Project Code

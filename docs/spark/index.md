@@ -44,6 +44,7 @@ Windows users:
 - Read [Windows and WSL](windows-wsl.md) first.
 - Open a new WSL terminal in VS Code.
 - For example, from the VS Code menu, select **Terminal / New Terminal**.
+  If **Terminal** is not visible, click the three dots (**...**).
 - Then run:
 
 ```bash
@@ -57,6 +58,7 @@ All other users:
 
 - Open a new terminal in VS Code.
 - For example, from the VS Code menu, select **Terminal / New Terminal**.
+  If **Terminal** is not visible, click the three dots (**...**).
 
 ## Step 2. Install Java 17+
 

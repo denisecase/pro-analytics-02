@@ -10,6 +10,8 @@ The project repository should already be open in VS Code.
 ## 1. Open a VS Code Terminal
 
 In VS Code, select **Terminal / New Terminal**.
+If **Terminal** is not visible, click the three dots (**...**).
+
 Verify that the terminal is open in the project root:
 
 ```shell

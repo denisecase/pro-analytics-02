@@ -35,6 +35,7 @@ The Kafka CLI scripts are `.sh` files and require a Linux shell.
 
 Open a new VS Code terminal.
 For example, from the menu select **Terminal / New Terminal**.
+If **Terminal** is not visible, click the three dots (**...**).
 
 If running Windows, type the following command:
 

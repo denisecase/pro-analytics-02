@@ -25,6 +25,7 @@ Windows users:
 - Read [Windows and WSL](../kafka/windows-wsl.md) first.
 - Open a new WSL terminal in VS Code.
 - For example, from the VS Code menu, select **Terminal / New Terminal**.
+  If **Terminal** is not visible, click the three dots (**...**).
 
 Your prompt will change to something like `username@DESKTOP:~$`.
 IMPORTANT: Do all steps below in this WSL terminal.
@@ -33,6 +34,7 @@ All other users:
 
 - Open a new VS Code terminal.
 - For example, from the menu select **Terminal / New Terminal**.
+  If **Terminal** is not visible, click the three dots (**...**).
 
 ## Step 2. Rename Your Terminal Tab to topics
 

@@ -48,6 +48,7 @@ Use **PowerShell** terminals for the project, producers, and consumers.
 
 Open a new VS Code terminal.
 For example, from the menu select **Terminal / New Terminal**.
+If **Terminal** is not visible, click the three dots (**...**).
 If running Windows, specify the terminal type as **wsl** or
 type `wsl`.
 Your prompt will change to something like `username@DESKTOP:~$`.

@@ -32,13 +32,12 @@ without revealing a personal email.
 
 </details>
 
-## Step 2. Open a NEW VS Code Terminal
+## Step 2. Open a Machine Terminal
 
-Open VS Code. From the menu, select **Terminal / New Terminal**.
-If **Terminal** is not visible, click the three dots (**...**).
+Open a machine terminal.
 
-- **Windows:** use **PowerShell** or **pwsh**, not Command Prompt.
-- **Mac/Linux:** use the default terminal (typically **zsh** or **bash**).
+- **On Windows:** use **PowerShell** or **pwsh**, not Command Prompt.
+- **On Mac/Linux:** use the default terminal (typically **zsh** or **bash**).
 
 <details markdown>
 <summary>WHY?</summary>
