@@ -7,8 +7,6 @@ store, manage, and share evolving code projects.
 GitHub and Git are widely used in professional
 software, data, and technology work.
 
-Go to <https://github.com/> and create a new account.
-
 <details markdown>
 <summary>WHY?</summary>
 
@@ -22,8 +20,6 @@ project changes over time.
 
 </details>
 
-Additional steps are below.
-
 ---
 
 ## Sign up for GitHub
@@ -36,7 +32,7 @@ You may wish to use a more permanent email address.
 3. Select **Sign up**.
 4. Enter your email address.
 5. Create a password.
-6. Pick a username. Your projects will appear under this name or alias.
+6. Pick a professional username or alias. It appears in project links.
 7. Verify your email. GitHub will send a verification link.
 
 ## Set Up Security
@@ -77,6 +73,10 @@ to your phone or authenticator app.
   alt="Microsoft Authenticator app icon"
   width="48"
 />
+
+## Verify
+
+Sign in to GitHub and open **Your profile** from the account menu.
 
 ---
 

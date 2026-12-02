@@ -81,6 +81,9 @@ Install **uv** using the official Windows method:
 > Do not install a project Python separately at this step.
 > Python will be installed per-project using **uv**.
 
+NOTE: Use the **standalone installer**.
+**uv self update** keeps **uv** current and works only with that installer.
+
 <details markdown>
 <summary>WHY?</summary>
 
@@ -114,13 +117,13 @@ Open a **brand new PowerShell** terminal window.
 On Windows, search for PowerShell from the Start menu and open it.
 Then use the new PowerShell terminal to run the following commands.
 
-- **copy and paste the first command** into the terminal and hit Enter or Return.
-- **copy and paste the second command** into the terminal and hit Enter or Return.
-- **copy and paste the third command** into the terminal and hit Enter or Return.
+Copy and paste each command, one at a time, and press Enter or Return.
 
 ```shell
 git --version
+
 code --version
+
 uv --version
 ```
 
@@ -153,6 +156,11 @@ WSL is especially useful when a project requires Linux-based services
 such as Apache Kafka, Apache Spark, or Apache Flink.
 
 </details>
+
+## Configure Git Next
+
+**Next (required):** [Configure Git](04-configure-git.md).
+Git is not ready until a name and email are set.
 
 ---
 

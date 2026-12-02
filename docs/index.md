@@ -46,6 +46,8 @@ New to this guide? **Start with Workflow A.**
     - Use **prek** to run automated checks before each commit.
     - **pyproject.toml** conventions are updated.
     - **marimo** notebooks named **app.py** are supported.
+    - Use GitHub's **noreply** email when
+      [configuring Git](workflow-a-set-up-machine/04-configure-git.md).
 
 ## Need Help?
 

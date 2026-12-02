@@ -3,8 +3,8 @@
 <!-- README opening order
 
 1. Title
-2. Project-specific resource badges (NotebookLM, etc.)
-3. Standard badges: Docs Site / Python / uv / CI / License / Links / Dependabot
+2. Project specific links, eg. Docs Site
+3. Standard tooling badges: Python / uv / CI / License / Links / Dependabot
 4. One-line positioning statement
 5. Hosted documentation link
 6. Requirements
@@ -13,9 +13,6 @@
 9. Citation
 10. License
 -->
-
-[![NotebookLM: Set Up Machine](https://img.shields.io/badge/NotebookLM-Set%20Up%20Machine-blue?logo=google)](https://notebooklm.google.com/notebook/7a2a6711-9cd0-4f3b-a39a-13f7a361d072)
-[![NotebookLM: Explore Example Project](https://img.shields.io/badge/NotebookLM-Explore%20Example%20Project-blue?logo=google)](https://notebook.google.com/notebook/c2de21ca-e973-4a44-9de6-be7ac501eb5d)
 
 [![Docs Site](https://img.shields.io/badge/docs-site-blue?logo=github)](https://denisecase.github.io/pro-analytics-02/)
 [![Python 3.14](https://img.shields.io/badge/python-3.14%2B-blue?logo=python)](https://github.com/denisecase/pro-analytics-02/blob/main/pyproject.toml)

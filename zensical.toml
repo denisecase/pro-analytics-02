@@ -72,6 +72,7 @@ extra_javascript = [
     "javascripts/concept-quiz.js", # CUSTOM: adds optional Concept Quiz functionality to pages.
     "javascripts/view-analytics.js", # CUSTOM: adds optional View Analytics functionality to pages.
     "javascripts/ai-assistant.js", # CUSTOM: adds optional AI Assistant functionality to pages.
+    "javascripts/show-me.js", # CUSTOM: adds a Hide help switch for Show me blocks.]
 ]
 
 # ============================================================

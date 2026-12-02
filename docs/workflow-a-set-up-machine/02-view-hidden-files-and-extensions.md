@@ -69,8 +69,9 @@ alt="Windows: Show extensions and hidden items" width="300">
 
 ## Verify
 
-Open a folder and check that file names end with extensions
-(for example **.txt** or **.py**) and that hidden files are visible.
+Confirm that the view settings above are turned on.
+
+The result will be checked when working with a project (in a later workflow).
 
 ---
 

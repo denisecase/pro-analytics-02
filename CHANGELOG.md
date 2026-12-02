@@ -13,6 +13,7 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
 
 - updated analytics to display during breaks also
 - updated workflows to support creation of new analytics projects
+- Removed links to Google Gemini Notebooks (previously NotebookLM).
 
 ---
 
@@ -101,6 +102,7 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
 
 - updated links
 - updated NotebookLM and video
+  (Google changed name to Gemini Notebook in July 2026).
 
 ---
 

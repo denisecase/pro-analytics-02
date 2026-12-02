@@ -5,7 +5,7 @@ use two asterisks instead of backticks
 for code. -->
 
 > Set up a machine for professional Python projects.
-> Do this just once per machine (or periodically to update tools).
+> Do this just once per machine (and periodically to update tools).
 
 <details markdown>
 <summary>WHY?</summary>
@@ -14,7 +14,7 @@ Professional Python projects depend on several tools working together:
 
 - GitHub stores projects,
 - Git tracks changes,
-- Python and **uv** run course code and tools,
+- **uv** installs and manages Python and runs project code and tools,
 - Visual Studio Code provides the coding workspace, and
 - local folders keep work organized.
 
@@ -41,7 +41,7 @@ For best results, **complete each step carefully** and
 
 1. [Create GitHub Account](01-create-github-account.md)
 2. [View File Extensions and Hidden Files and Folders](02-view-hidden-files-and-extensions.md)
-3. Install Tools (git, vs code, uv):
+3. Install Tools (Git, VS Code, uv):
    [Linux/WSL](03a-linux-install-tools.md) OR
    [macOS](03b-mac-install-tools.md) OR
    [Windows](03c-windows-install-tools.md)
@@ -55,31 +55,13 @@ For best results, follow instructions carefully.
 
 ## Success
 
-This workflow is complete when you can:
+This workflow is complete when each step above is verified:
 
-1. Provide a link to your GitHub account.
-
-2. View File Extensions and Hidden Files and Folders.
-
-3. Verify the required development tools:
-
-        git --version
-        code --version
-        uv --version
-
-4. Verify Git global configuration:
-
-        git config --global user.name
-        git config --global user.email
-
-5. Change directory to the **Repos** folder.
-
-## Optional Resources
-
-Google NotebookLMs have been set up to help with:
-
-- [Workflow A: Set Up Machine](https://notebooklm.google.com/notebook/7a2a6711-9cd0-4f3b-a39a-13f7a361d072)
-- [Workflow B: Explore Example Project](https://notebooklm.google.com/notebook/c2de21ca-e973-4a44-9de6-be7ac501eb5d)
+1. A GitHub account exists.
+2. File extensions and hidden files are visible.
+3. Each required tool reports a version.
+4. Git reports the configured name and email.
+5. A terminal opens in the non-cloud synced **Repos** folder.
 
 <!-- markdownlint-disable MD013 -->
 

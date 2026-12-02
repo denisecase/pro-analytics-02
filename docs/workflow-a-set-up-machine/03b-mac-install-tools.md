@@ -32,7 +32,10 @@ To check, open **Terminal** and run:
 git --version
 ```
 
-If Git is missing or outdated, install it from the official site:
+If Git is missing, macOS may offer to install the
+**command line developer tools**.
+Select **Install**; they include Git.
+For updates or other options, see:
 <https://git-scm.com/>
 
 <details markdown>
@@ -86,10 +89,8 @@ Follow the official installation instructions from Astral:
 > Do not install a project Python separately at this step.
 > Python will be installed per-project using **uv**.
 
-NOTE: We use `uv self update` to keep `uv` updated.
-That command only works when `uv` is installed via the standalone installer.
-It errors out for `uv` installed through Homebrew, pip, or pipx,
-so installing via those methods is not recommended.
+NOTE: Use the **standalone installer**.
+**uv self update** keeps **uv** current and works only with that installer.
 
 <details markdown>
 <summary>WHY?</summary>
@@ -122,18 +123,26 @@ Environment changes may not be available in terminals that are already open.
 
 Open a **brand new terminal** window and run the following commands.
 
-- **copy and paste the first command** into the terminal and hit Enter or Return.
-- **copy and paste the second command** into the terminal and hit Enter or Return.
-- **copy and paste the third command** into the terminal and hit Enter or Return.
+Copy and paste each command, one at a time, and press Enter or Return.
 
 ```shell
 git --version
+
 code --version
+
 uv --version
 ```
 
 Each command should display a version number.
 If any command fails, revisit the corresponding installer.
+
+## Configure Git Next
+
+Each command should display a version number.
+If any command fails, revisit the corresponding installer.
+
+**Next (required):** [Configure Git](04-configure-git.md).
+Git is not ready until a name and email are set.
 
 ---
 

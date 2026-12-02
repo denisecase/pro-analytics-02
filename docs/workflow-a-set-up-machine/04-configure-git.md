@@ -1,83 +1,100 @@
 # 🟢 Configure Git
 
-After installing Git, configure Git by setting your global `user.name` and `user.email`. (Two commands.)
+Set the name and email that Git records with each commit.
+Use GitHub's **noreply** address so a personal email is not published.
 
 <details markdown>
 <summary>WHY?</summary>
 
-Git records the name and email associated with each saved project change.
-
+Git records a name and email with each saved project change.
 This information helps identify who made each change in a project history.
 
-Configuring Git correctly makes local commits match the expected GitHub
-identity and keeps project history clear.
+In a public repository, anyone can see it.
+GitHub's noreply address connects commits to a GitHub account
+without revealing a personal email.
 
 </details>
 
-## 1. Open VS Code
+## 1. Get the Private Email Address from GitHub
 
-Open your VS Code editor. We'll use the terminal available in VS Code.
+1. Sign in to <https://github.com/>.
+2. Click the profile picture, then **Settings**.
+3. Select **Emails**.
+4. Turn on **Keep my email addresses private**.
+5. Turn on **Block command line pushes that expose my email**.
+6. Copy the address ending in **users.noreply.github.com**.
+   It is shown near the **Keep my email addresses private** setting.
 
-## 2. Configure Git
+![noreply email](images/configure-git-with-noreply-email.png)
 
-### First, Open a NEW VS Code Terminal
+## 2. Open a NEW VS Code Terminal
 
-Use the VS Code menu to select **Terminal / New Terminal**.
+Open VS Code. From the menu, select **Terminal / New Terminal**.
+If **Terminal** is not visible, click the three dots (**...**).
 
-NOTE: You may need to click the three dots to see all menu options.
-The VS Code menu starts: File, Edit, Selection, View, and the rest may be hidden behind three dots.
-Click the three dots (for more) as needed to expose and click on the **Terminal** menu option,
-then click on the **New Terminal** menu option.
+- **Windows:** use **PowerShell** or **pwsh**, not Command Prompt.
+- **Mac/Linux:** use the default terminal (typically **zsh** or **bash**).
 
 <details markdown>
-<summary> WHY? </summary>
+<summary>WHY?</summary>
 
 Opening a new terminal ensures the terminal knows about recently installed Git.
 
-- If **Windows**, always use a terminal type of **PowerShell** (powershell)
-  or **PowerShell Core** (pwsh).
-  Do NOT use the older Command Prompt.
-- If **Mac/Linux**, use your default terminal (typically **zsh** or **bash**).
-
 </details>
 
-### Then, Run the Two Git Configuration Commands
-
-<!-- markdownlint-disable MD034 -->
-
-In the terminal panel that opens at the bottom of VS Code,
-
-- **type** the first command, changing "Your Name" to use YOUR name/alias in quotes,
-  and hit ENTER or RETURN, then
-- **type** the second command, changing youremail@example.com to the email
-  you used for GitHub, and hit ENTER or RETURN.
+## 3. Run the Two Git Configuration Commands
 
 > NOTE: The **name** (or alias) will be publicly associated with your contributions on GitHub.
 > Since GitHub is part of my professional portfolio, I use "Denise Case".
 > If anonymity is required (or preferred), choose differently.
 > You are never required to use your real name.
 
+Type each command and press ENTER or RETURN.
+**Important**:
+
+- Replace **Your Name** with a name or alias. Keep the quotes.
+- Replace **ID+USERNAME@users.noreply.github.com**
+  with the address copied from GitHub. Keep the quotes.
+
+<!-- markdownlint-disable MD034 -->
+
 ```shell
 git config --global user.name "Your Name"
-git config --global user.email youremail@example.com
+git config --global user.email "ID+USERNAME@users.noreply.github.com"
 ```
 
 <!-- markdownlint-enable MD034 -->
 
-## 3. Verify Git Configuration
+![Example: configure git on Windows](images/configure_git.png)
 
-In the same terminal,
+## 4. Verify Git Configuration
 
-- **copy-and-paste the first command** into the terminal and hit ENTER or RETURN to run it.
-- **copy-and-paste the second command** into the terminal and hit ENTER or RETURN to run it.
-
-Verify that they correctly show your user.name and user.email.
-If not, repeat the configuration commands using the correct information.
+In the same terminal, copy and paste each command, one at a time.
 
 ```shell
 git config --global user.name
 git config --global user.email
 ```
+
+The first should show the chosen name.
+The second should show an address ending in **users.noreply.github.com**.
+If not, repeat step 3.
+
+![Example: verify git on Windows](images/verify_git.png)
+
+<details markdown>
+<summary>Push rejected for exposing a private email?</summary>
+
+A commit made before this setup may still carry the old email.
+After completing step 3, update the most recent commit, then push again:
+
+```shell
+git commit --amend --reset-author --no-edit
+```
+
+This fixes only the most recent commit.
+
+</details>
 
 ---
 

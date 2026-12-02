@@ -69,6 +69,12 @@ directly from the terminal.
 Follow the official installation instructions from Astral:
 <https://docs.astral.sh/uv/getting-started/installation/>
 
+> Do not install a project Python separately at this step.
+> Python will be installed per-project using **uv**.
+
+NOTE: Use the **standalone installer**.
+**uv self update** keeps **uv** current and works only with that installer.
+
 <details markdown>
 <summary>WHY?</summary>
 
@@ -100,15 +106,23 @@ Environment changes may not be available in terminals that are already open.
 
 Open a **brand new terminal** window and run the following commands.
 
-- **copy and paste the first command** into the terminal and hit Enter or Return.
-- **copy and paste the second command** into the terminal and hit Enter or Return.
-- **copy and paste the third command** into the terminal and hit Enter or Return.
+Copy and paste each command, one at a time, and press Enter or Return.
 
 ```shell
 git --version
+
 code --version
+
 uv --version
 ```
+
+Each command should display a version number.
+If any command fails, revisit the corresponding installer.
+
+## Configure Git Next
+
+**Next (required):** [Configure Git](04-configure-git.md).
+Git is not ready until a name and email are set.
 
 ---
 
