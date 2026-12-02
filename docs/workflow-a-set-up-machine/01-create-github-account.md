@@ -80,4 +80,6 @@ Sign in to GitHub and open **Your profile** from the account menu.
 
 ---
 
+**Next:** [View File Extensions and Hidden Files](02-view-hidden-files-and-extensions.md)
+
 [◄ Back to 🟢 Workflow A](index.md)

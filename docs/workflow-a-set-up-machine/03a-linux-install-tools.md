@@ -72,7 +72,8 @@ Follow the official installation instructions from Astral:
 > Do not install a project Python separately at this step.
 > Python will be installed per-project using **uv**.
 
-NOTE: Use the **standalone installer**.
+NOTE: On that page, use the first method, **Standalone installer**.
+Copy the command for this system, paste it into a terminal, and press Enter or Return.
 **uv self update** keeps **uv** current and works only with that installer.
 
 <details markdown>
@@ -119,11 +120,9 @@ uv --version
 Each command should display a version number.
 If any command fails, revisit the corresponding installer.
 
-## Configure Git Next
+---
 
 **Next (required):** [Configure Git](04-configure-git.md).
 Git is not ready until a name and email are set.
-
----
 
 [◄ Back to 🟢 Workflow A](index.md)

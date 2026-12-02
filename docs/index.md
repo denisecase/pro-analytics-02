@@ -7,12 +7,13 @@ for code. -->
 A cross-platform guide to **professional Python projects** with modern tools,
 for students, instructors, and practitioners on Windows, macOS, or Linux.
 
-This shared guide supplies common details, explanations, and troubleshooting,
-so individual projects can keep their instructions short.
+Develop transferable skills for building reliable, reproducible, and maintainable projects.
+
+Learn these common workflows and apply them to many projects.
 
 !!! first "First is the Worst"
 
-    The first time through each step is the hardest,
+    The first time through each workflow is the hardest,
     with new tools and terms arriving together.
     Allow extra time.
     Tools are installed once, setup becomes routine,

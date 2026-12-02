@@ -53,7 +53,7 @@ Type each command and press ENTER or RETURN.
 **Important**:
 
 - Replace **Your Name** with a name or alias. Keep the quotes.
-- Replace **ID+USERNAME@users.noreply.github.com**
+- Replace the whole example address, **ID+USERNAME@users.noreply.github.com**,
   with the address copied from GitHub. Keep the quotes.
 
 <!-- markdownlint-disable MD034 -->
@@ -97,5 +97,7 @@ This fixes only the most recent commit.
 </details>
 
 ---
+
+**Next:** [Create the Repos Folder](05-create-repos-folder.md)
 
 [◄ Back to 🟢 Workflow A](index.md)

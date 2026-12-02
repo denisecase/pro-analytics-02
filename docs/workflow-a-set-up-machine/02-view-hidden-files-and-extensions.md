@@ -75,4 +75,7 @@ The result will be checked when working with a project (in a later workflow).
 
 ---
 
+**Next:** install tools for [Windows](03c-windows-install-tools.md),
+[macOS](03b-mac-install-tools.md), or [Linux/WSL](03a-linux-install-tools.md).
+
 [◄ Back to 🟢 Workflow A](index.md)
