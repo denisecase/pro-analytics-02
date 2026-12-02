@@ -4,56 +4,53 @@
 use two asterisks instead of backticks
 for code. -->
 
-This repository provides a clear, concise guide for professional Python projects.
+A cross-platform guide to **professional Python projects** with modern tools,
+for students, instructors, and practitioners on Windows, macOS, or Linux.
 
-The "happy path" can be fairly concise and clear,
-but it can also be unusual.
-This shared guide provides the details, explanation, and troubleshooting so we don't have to include this content with each project.
+This shared guide supplies common details, explanations, and troubleshooting,
+so individual projects can keep their instructions short.
 
 !!! first "First is the Worst"
 
-    The first time through each step is the hardest.
-    New tools, new terms, and new steps all have to line up,
-    so **allow extra time when performing a workflow for the first time**.
-
-    It gets easier with experience.
-    The tools are installed just once and the project setup steps become routine.
-    The professional workflow enables every project that follows.
+    The first time through each step is the hardest,
+    with new tools and terms arriving together.
+    Allow extra time.
+    Tools are installed once, setup becomes routine,
+    and the same professional workflow supports many future projects.
 
 ## The Five Workflows
 
+New to this guide? **Start with Workflow A.**
+
 - 🟢 [**A. Set Up Machine**](workflow-a-set-up-machine/):
-  get a machine ready for modern development.
-  Typically done when setting up a new machine and
-  to keep tools updated when starting a new course.
-  Correct setup makes everything else easier.
+  prepare a machine for modern Python development.
+  Use for a new machine, or to update tools before a new course.
 - 🔵 [**B. Explore Example Project**](workflow-b-explore-example-project/):
-  explore a professional Python
-  example project (a working textbook).
+  explore a professional Python example project (a working textbook).
 - 🟠 [**C. Start New Project**](workflow-c-start-new-project/):
-  **create and configure a new GitHub repository**,
+  create and configure a new GitHub repository,
   using the example as a guide.
 - 🟣 [**D. Apply Skills**](workflow-d-apply-skills/):
-  **apply your new skills** to a unique data problem
-  by **progressively** implementing a custom project.
+  apply the techniques from the example project
+  to a unique data problem,
+  progressively implementing a custom project.
 - 🔴 [**E. Finalize Project**](workflow-e-finalize/):
-  **finalize your project** for your GitHub portfolio.
+  polish the project for a GitHub portfolio.
 
 !!! returning "For Returning Users"
 
-    If you have used this guide before, some tools and conventions have evolved.
+    Tools evolve, so an earlier setup may be out of date.
 
-    - Updated uv Python manager process.
-    - Python is managed per project by uv.
-    - Updated pyproject.toml conventions.
-    - Dropped Node and npx installation.
-    - Replaced Pyright/Pylance with new
-      ty for type checking.
-    - Replaced pre-commit with prek.
-    - Added support for marimo notebooks named app.py.
+    - Use **uv** to manage Python for each project.
+    - Use **ty** to catch type mistakes.
+    - Use **prek** to run automated checks before each commit.
+    - **pyproject.toml** conventions are updated.
+    - **marimo** notebooks named **app.py** are supported.
 
-    For best results, do not assume an earlier setup is still current.
-    Follow the steps to confirm the processes are followed.
+## Need Help?
+
+If a step does not work as expected, consult the Help section
+or the troubleshooting resources provided with each workflow.
 
 ## OPTIONAL: Share Feedback
 
