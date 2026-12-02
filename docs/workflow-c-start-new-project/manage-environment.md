@@ -115,9 +115,9 @@ This is a Windows security-policy issue that happens on some machines.
 2. Type and choose: Python: Select Interpreter
 3. Choose the interpreter inside this project's .venv folder
 
-![Choose Python: Select Interpreter](./images/Python-Select-Interpreter.png)
+![Choose Python: Select Interpreter](../images/Python-Select-Interpreter.png)
 
-![Choose recommended local .venv](./images/Python-Recommended-Local-Dot-venv.png)
+![Choose recommended local .venv](../images/Python-Recommended-Local-Dot-venv.png)
 
 ### Reload VS Code
 
