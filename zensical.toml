@@ -200,7 +200,7 @@ nav = [
         { "The Development Loop" = [
             { "Set up environment" = "workflow-d-apply-skills/manage-environment.md" },
             { "Set up hooks" = "workflow-d-apply-skills/git-hooks.md" },
-            { "Run Python" = "workflow-d-apply-skills/run-python.md" },
+            { "Run Python" = "reference/python/running-python.md" },
             { "Do chores" = "workflow-d-apply-skills/run-chores.md" },
             { "Git add-commit-push" = "workflow-d-apply-skills/git-add-commit-push.md" },
         ] },
