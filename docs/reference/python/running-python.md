@@ -11,7 +11,7 @@ consistent across Windows, macOS, and Linux.
 
 ---
 
-## 1. Python Run Requirements
+## Python Run Requirements
 
 When running a Python project:
 
@@ -28,7 +28,7 @@ If these are incorrect, you may see:
 Using a consistent project structure and `uv run` commands
 helps prevent these problems.
 
-## 2. Recommended Project Structure (Use `src/`)
+## Recommended Project Structure (Use `src/`)
 
 A widely used and recommended layout is the **src layout**, which separates:
 
@@ -47,7 +47,7 @@ Use **underscores** in Python folder and file names.
 - Underscores used on the Python side (imports, modules, folders).
 - Dashes used on the packaging side (repo name, PyPI, metadata).
 
-## 3. Import Local Modules Using Package Names
+## Import Local Modules Using Package Names
 
 Inside `src/project_package/`:
 
@@ -65,7 +65,7 @@ from project_package.other_module import some_function
 Package-based imports make dependencies between modules explicit
 and help Python, VS Code, and automated tools resolve them consistently.
 
-## 4. Option 1: Run a File as a Script
+## Option 1: Run a File as a Script
 
 From the project root:
 
@@ -83,7 +83,7 @@ Direct script execution is useful for standalone scripts,
 but is generally **not recommended** for applications organized
 as Python packages.
 
-## 5. Option 2: Run a File as a Module (Preferred)
+## Option 2: Run a File as a Module (Preferred)
 
 From the project root:
 
@@ -104,7 +104,7 @@ This approach:
 For `src/` projects, **run code as a module**
 unless the project README specifies otherwise.
 
-## 6. Editor: Open One Project at a Time
+## Editor: Open One Project at a Time
 
 Editors such as VS Code:
 

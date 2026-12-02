@@ -17,7 +17,7 @@ to publish project documentation.
 The documentation site is separate from the source code
 and project outputs, which reflects common professional practice.
 
-## 1. Enable GitHub Pages (for Project Documentation)
+## Step 1. Enable GitHub Pages (for Project Documentation)
 
 Instructions:
 

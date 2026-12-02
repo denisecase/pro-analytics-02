@@ -41,7 +41,7 @@ can experiment with and use to solve new problems.
 2. [Create Your New GitHub Repository](02-start-in-github.md)
 3. [Configure Repository Settings](03-configure-repo-settings.md)
 4. [Clone Your New Repository](04-clone-repo-to-local.md)
-5. [Open Your Cloned Repository in VS Code](05-open-vscode-extensions-maybe-kafka.md)
+5. [Open the Project in VS Code](05-open-vscode-extensions-maybe-kafka.md)
 6. [Customize README.md](06-customize-readme.md)
 7. [⭐Git Add-Commit-Push to GitHub](git-add-commit-push.md)
 
@@ -62,14 +62,9 @@ to indicate that this project will hold **your** custom work.
 
 ## Success
 
-This workflow is complete when you can:
-
-1. Provide a clickable link to your custom GitHub repository.
-2. Open your custom project in VS Code.
-3. Explain the purpose of the main project files and folders.
-4. Identify and explain your project-specific configuration changes.
-5. Set up the Python environment and run the project checks.
-6. Commit and push your changes to your custom GitHub repository.
+- [ ] The project runs and passes its checks on the local machine.
+- [ ] The main files and the custom changes can be explained.
+- [ ] The changes are visible in the new GitHub repository.
 
 ---
 

@@ -1,6 +1,6 @@
 # 🔵 Read and Understand the Project
 
-> Study the working example.
+> Understand the purpose, organization, and execution of an existing project.
 
 <details markdown>
 <summary>WHY?</summary>
@@ -8,11 +8,11 @@
 Professional work often requires understanding existing code
 rather than starting from nothing.
 
-Reading a working example helps explain the problem,
+Exploring an existing project helps explain the problem,
 data, project structure, execution flow, and results.
 
 Focus on the **overall flow and objective of the project**.
-It's **not** necessary to understand every line of code at this point.
+Understanding every line of code is **not** necessary at this point.
 
 </details>
 
@@ -20,27 +20,27 @@ It's **not** necessary to understand every line of code at this point.
 
 Real-world projects contain many files,
 so most professional projects follow a predictable organization.
-You can use the
+
+The
 [Professional Python Project Explainer](https://denisecase.github.io/professional-python-project-explainer/)
-to get information about common files and folders.
+provides information about common files and folders.
 
 ## Objectives
 
-By the end of this step you should understand:
+Develop an understanding of:
 
 - the **purpose** of the project
 - the main **tools and techniques** used
-- how data flows through the program
+- how **data flows** through the program
 
-## 1. Start with the Supporting Information
+## Step 1. Start with Supporting Information
 
-Look at the project on GitHub.
+Explore the project on GitHub.
 
 ### README.md (root project folder)
 
 Scroll down to read the README.md.
-This is the key landing page for GitHub projects.
-It should include:
+This is the primary landing page for the project.
 
 - What is the purpose of the project?
 - What problem does it address?
@@ -48,11 +48,11 @@ It should include:
 
 ### GitHub About Section
 
-Try to find the "About" Section.
-It should include:
+Locate the GitHub **About** section.
+Common components include:
 
 - A short project description
-- There might be a clickable link to the project documentation.
+- A link to the project documentation or website
 - Topics (keywords) that describe the project
 
 ### Project Documentation
@@ -60,40 +60,38 @@ It should include:
 - Click the documentation or website link in the GitHub About section, if provided.
 - Read the documentation home page (usually `docs/index.md`).
 - Explore a few other documentation pages.
-- Notice how the project explains its purpose, provides instructions, and presents its work to others.
-- GitHub hosts the project documents via GitHub Pages.
+- Notice how the project explains its purpose, provides instructions,
+  and presents its work to others.
+
+Many projects publish documentation using GitHub **Pages**.
 
 ### GitHub Activity
 
 - Find the **Commits** link on the Code page.
 - How many commits have been made?
 - When was the most recent commit?
-- Can you trace the evolution from the messages?
-- Explore the **Actions** tab.
+- What do the commit messages reveal about the project's evolution?
+- Explore the **Actions** tab, if available.
 - Are automated checks passing?
 
 Commits record changes to a project.
-Try clicking on one to see what changed.
+Select a commit to see what changed.
 
-## 2. Then Look at the Project Organization
+## Step 2. Then Review Project Organization
 
-Many projects are organized using common folders.
+Many professional projects use common files and folders.
+Explore the following components where present.
 
 ### Documentation (docs/)
 
-First, find the docs folder.
-This holds the information explored above when reviewing the project documentation.
-The files have a .md extension and are written in Markdown, a super simple
-markup language.
-GitHub Pages hosts them as web pages for easy reading and navigation.
-
-Then, explore in more detail.
-We'll start by scanning the project configuration information
-and then start looking into the project code (the instructions).
+Documentation is often stored in a folder named **docs**.
+Markdown files have a **.md** extension and use a simple markup language.
+Tools such as Zensical can generate web pages from these files
+for easy reading and navigation.
 
 ### Data (data/)
 
-Data is typically stored in a folder named "data".
+Data is often stored in a folder named **data**.
 Explore any available input datasets.
 
 - What does one row or record represent (the grain)?
@@ -102,66 +100,71 @@ Explore any available input datasets.
 
 ### Source Code (src/)
 
-Python modules are typically stored in a folder named src (short for "source code").
-There may be another package folder under src.
-Keep going until you find Python files (with a .py extension).
+Python modules are often stored in a folder named **src** (source code).
+An additional package folder may exist under src.
+Locate the Python files (with a .py extension).
 
 <details markdown>
 <summary>
 More about source code</summary>
 
-Execution often begins in the main() entry point towards the end of the file:
+Execution often begins in the main() function,
+typically defined towards the end of the file:
 
 ```python
 def main():
-    # This is where execution logic begins
+    # This is where the main execution logic begins
 ```
 
-When exploring the example project:
+When exploring the project:
 
-- identify the command and file that starts execution (see README.md).
-- find the **main()** function or application entry point (e.g. in src/).
-- observe which functions are called by the main() function.
-- identify any reusable utility modules (supporting .py files) and their functions
-- follow how data moves through the program
-- note what arguments are passed to functions (inside parentheses) and what each function returns
-- find the functions - they are reusable blocks of instructions and usually have a descriptive name
+- Identify the command and file that starts execution (see README.md).
+- Locate the **main()** function or application entry point (e.g. in src/).
+- Observe which functions are called by the main() function.
+- Identify any reusable utility modules (supporting .py files) and their functions
+- Follow how data moves through the program
+- Note which arguments are passed to functions (inside parentheses) and what each function returns.
+- Observe how descriptive function names help explain their purpose.
+
+**Functions** are reusable blocks of instructions.
+Functions are critical to good project organization.
 
 </details>
 
 ### Tests (tests/, if present)
 
-Many projects will have a tests folder.
-We can test our functions to ensure they are still working correctly after making changes to the project.
-Tests can be run automatically and are a common part of working with code.
+Many professional projects include a **tests** folder.
+Automated tests help verify that code continues to work correctly
+as the project evolves.
 
 - Does the project include a tests folder?
-- If so, how many modules (Python files) are there?
+- If so, how many test modules (Python files) are present?
 - What are they named?
-- Open a test file (if available) - what src files are imported?
+- What source modules are imported?
+- What behavior is being verified?
 
 ### Outputs (artifacts/ or output/)
 
-If there is an artifacts or output folder, it typically holds outputs generated by the project.
-These will often be empty until you run the project code to generate them.
+These folders often hold outputs generated by the project.
+They may be empty until the project is run.
 
-- Review any available generated results, charts, or reports
+- Review any available generated results, charts, or reports.
 
 ### Notebooks (notebooks/)
 
-Some projects might include a Jupyter notebook in the notebooks folder.
+Some projects include Jupyter notebooks,
+often stored in a **notebooks** folder.
 
-If there is a file in the notebooks folder, it might have a .ipynb file extension.
-Click on it and read the notebook.
-Try to follow the logic.
+Locate any files with an .ipynb extension.
+Open a notebook and follow its logic.
 
 ### Project Configuration (pyproject.toml)
 
-The `pyproject.toml` is in the root project folder.
-It configures a Python project.
-It might look a bit overwhelming, but it will stay mostly the
-same for all projects.
-Just scan it and see if you can:
+The **pyproject.toml** file configures a Python project
+and is typically located in the root project folder.
+
+Many configuration conventions remain consistent across projects.
+Scan the file to:
 
 - Identify the required Python version.
 - Review the external dependencies (free packages of code) used by the project.
@@ -171,25 +174,22 @@ Just scan it and see if you can:
 
 Marimo supports interactive, reactive Python notebooks and apps.
 Some Marimo apps are published online along with project documentation.
-Look for a Python file such as `app.py`.
-It may be in the project root, `src/`, or `notebooks/`.
-Marimo reactive apps are new - not all example projects have them.
+
+Look for a Python file such as **app.py**.
+It may be in the project root, **src/**, or **notebooks/**.
+
+Not all projects include reactive notebooks.
 
 ---
 
 ## Success
 
-You are ready to continue when you can:
-
-- [ ] Explain the problem and intended results.
-- [ ] Describe any data, its grain, and important variables.
-- [ ] Identify the Python version, dependencies, and project structure.
-- [ ] Locate the project code.
-- [ ] Identify which file includes the main execution entry point.
-- [ ] Identify any supporting utility modules.
-- [ ] Identify any Jupyter notebooks (usually in the notebooks folder)
-- [ ] Identify any reactive Marimo notebooks (may be named app.py)
+- [ ] Explain the purpose of the project.
+- [ ] Describe how the project is organized.
+- [ ] Explain how the project runs and produces results.
 
 ---
+
+**Next:** [Clone the Repository](03-clone-repository.md)
 
 [◄ Back to 🔵 Workflow B](index.md)

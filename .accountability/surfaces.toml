@@ -236,7 +236,7 @@ requires_review = ["human_review"]
 requires_evidence = ["decision_note"]
 ai_max_authority = "drafting"
 
-# --- Workflow B: Explore Example Project ---
+# --- Workflow B: Explore Existing Project ---
 
 [[surface]]
 id = "workflow-b-example-project"

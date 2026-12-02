@@ -22,7 +22,7 @@ commands predictable.
 
 ## Required Tools
 
-### 1. Git
+### Step 1. Install Git (Version Control System)
 
 Git is often already installed on macOS.
 
@@ -51,7 +51,7 @@ Git is used with GitHub, but they are different.
 
 </details>
 
-### 2. Visual Studio Code
+### Step 2. Install Visual Studio Code (Project Editor)
 
 Task 2.1. REQUIRED. Download VS Code and follow all instructions in
 **Install VS Code on macOS**:
@@ -81,7 +81,7 @@ directly from the terminal.
 
 </details>
 
-### 3. uv (Python environment and dependency manager)
+### Step 3. Install uv (Python manager)
 
 Follow the official installation instructions from Astral:
 <https://docs.astral.sh/uv/getting-started/installation/>

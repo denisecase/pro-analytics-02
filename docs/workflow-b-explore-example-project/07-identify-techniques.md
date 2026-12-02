@@ -1,18 +1,18 @@
 # 🔵 Identify Reusable Techniques
 
-> Phase 3. Recognize techniques that can be applied to other problems.
+> Recognize techniques that can be applied to other problems.
 
 ## Goal
 
 Identify the important techniques and tools
-demonstrated in the example
+demonstrated in the project
 and explain when and why they may be useful.
 
 ## Identify the Techniques and Tools
 
 For each important technique and tool used, consider:
 
-- WHAT: What does the example demonstrate?
+- WHAT: What does the project demonstrate?
 - WHY: Why was this appropriate for the problem?
 - WHEN: Under what conditions would this be useful?
 - WHERE: What other problems might benefit from this?
@@ -33,12 +33,12 @@ Techniques and tools may include:
 
 ## Success
 
-You are ready to continue after:
+Verify the following skills:
 
-- [ ] Identifying useful techniques from the example.
-- [ ] Explaining how and why they were used.
-- [ ] Recognizing when they could be applied to other problems.
-- [ ] Distinguishing reusable techniques from project-specific details.
+- [ ] Identify useful techniques from the project.
+- [ ] Explain how and why they were used.
+- [ ] Recognize when they could be applied to other problems.
+- [ ] Distinguish reusable techniques from project-specific details.
 
 ---
 

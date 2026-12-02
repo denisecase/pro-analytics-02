@@ -43,10 +43,9 @@ review the error messages and investigate before continuing.
 
 ## Verification
 
-- [ ] My project runs without errors.
-- [ ] The expected output and/or success message appears.
-- [ ] Expected results and visualizations are produced.
-- [ ] I can explain what the project does and what the results show.
+- [ ] The project runs without errors.
+- [ ] Expected results are produced.
+- [ ] You can explain what the results show with your observations, interpretations, and insights.
 
 ## Professional Recommendations and Reminders
 

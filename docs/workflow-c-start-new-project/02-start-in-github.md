@@ -1,6 +1,6 @@
 # 🟠 Start in GitHub to Create a New Repository
 
-Create your own GitHub repository for your new project.
+> Create your own GitHub repository for a new project.
 
 ## Create Your Custom Repository from the Template (Recommended)
 
@@ -17,10 +17,15 @@ the **original example project repository**.
 1. Click **Use this template** (near the green **Code** button).
 2. Select **Create a new repository**.
 3. Choose your GitHub account as the **Owner**.
-4. Select **Public**.
-5. Click **Create repository**.
+4. Enter a name for your new repository. Follow conventions.
+   - Use all lowercase letters.
+   - Use dashes between words.
+   - Do NOT use spaces or special characters.
+   - Follow the naming pattern or guidance provided.
+5. Select **Public**.
+6. Click **Create repository**.
 
-You now have your own GitHub repository containing the example project.
+You now have your own GitHub repository.
 
 You will review the important parts of each file and make changes
 as you work through the project.
@@ -32,7 +37,7 @@ Alternatively, if you have already created several GitHub projects,
 you may create a new repository and build the project yourself.
 
 Note that many example projects include a fair amount of tooling.
-These tooling provide silent helpers to ensure project code works,
+These tools provide silent helpers to check project code,
 as well as GitHub Actions pre-configured to run
 CI/CD (continuous integration/continuous deployment)
 for the project files and documentation.
@@ -61,11 +66,9 @@ but does not provide complete instructions for building every component from scr
 
 ## Verification
 
-After this step, you should have your own complete GitHub project repository.
-
-- [ ] I created a new repository based on the example under my GitHub account.
-- [ ] I can provide a clickable link to my new custom GitHub repository
-      with all the components of the working example.
+- [ ] A new public repository exists under the intended GitHub account.
+- [ ] The repository contains the expected files and folders.
+- [ ] The repository URL is available to share.
 
 ---
 

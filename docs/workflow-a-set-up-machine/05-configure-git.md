@@ -15,7 +15,7 @@ without revealing a personal email.
 
 </details>
 
-## 1. Get the Private Email Address from GitHub
+## Step 1. Get the Private Email Address from GitHub
 
 1. Sign in to <https://github.com/>.
 2. Click the profile picture, then **Settings**.
@@ -32,7 +32,7 @@ without revealing a personal email.
 
 </details>
 
-## 2. Open a NEW VS Code Terminal
+## Step 2. Open a NEW VS Code Terminal
 
 Open VS Code. From the menu, select **Terminal / New Terminal**.
 If **Terminal** is not visible, click the three dots (**...**).
@@ -47,7 +47,7 @@ Opening a new terminal ensures the terminal knows about recently installed Git.
 
 </details>
 
-## 3. Run the Two Git Configuration Commands
+## Step 3. Run the Two Git Configuration Commands
 
 > NOTE: The **name** (or alias) will be publicly associated with your contributions on GitHub.
 > Since GitHub is part of my professional portfolio, I use "Denise Case".
@@ -77,7 +77,7 @@ git config --global user.email "ID+USERNAME@users.noreply.github.com"
 
 </details>
 
-## 4. Verify Git Configuration
+## Verification
 
 In the same terminal, copy and paste each command, one at a time.
 

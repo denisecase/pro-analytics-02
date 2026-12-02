@@ -11,7 +11,7 @@ Open the project in VS Code using
 code .
 ```
 
-## 1. Open a VS Code Terminal
+## Step 1. Open a VS Code Terminal
 
 In VS Code, select Terminal / New Terminal.
 Verify that the terminal is open in the project root:
@@ -30,7 +30,7 @@ Continue once you see both pyproject.toml and README.md.
 
 </details>
 
-## 2. Create or Update the Project Environment
+## Step 2. Create or Update the Project Environment
 
 Run the following commands in the VS Code terminal.
 Copy and paste one command at a time and hit Enter or Return after pasting to run it.
@@ -73,7 +73,7 @@ In production, updates may need to be more controlled.
 
 </details>
 
-## Important: Environment Verification
+## Step 2 Verification
 
 Run:
 
@@ -112,7 +112,7 @@ This is a Windows security-policy issue that happens on some machines.
 
 </details>
 
-## 3. Align VS Code with the Project Environment
+## Step 3. Align VS Code with the Project Environment
 
 ### Ensure VS Code uses the project .venv/
 
@@ -129,7 +129,7 @@ This is a Windows security-policy issue that happens on some machines.
 1. Open the Command Palette (same as before).
 2. Type or choose: Developer: Reload Window
 
-## Verification
+## Step 3 Verification
 
 - VS Code uses the Python interpreter inside this project's .venv/ folder.
 - VS Code reloads without warnings about a missing Python environment.

@@ -43,7 +43,7 @@ By the end of setting up a Kafka project you will have:
 
 Project instructions are provided with the project.
 There will be additional tasks as you work through
-[Workflow B: Explore Example Project](../workflow-b-explore-example-project/).
+[Workflow B: Explore Existing Project](../workflow-b-explore-example-project/).
 
 ## After Finishing a Work Session
 

@@ -26,7 +26,7 @@ New to this guide? **Start with Workflow A.**
 - 🟢 [**A. Set Up Machine**](workflow-a-set-up-machine/):
   prepare a machine for modern Python development.
   Use for a new machine, or to update tools before a new course.
-- 🔵 [**B. Explore Example Project**](workflow-b-explore-example-project/):
+- 🔵 [**B. Explore Existing Project**](workflow-b-explore-example-project/):
   explore a professional Python example project (a working textbook).
 - 🟠 [**C. Start New Project**](workflow-c-start-new-project/):
   create and configure a new GitHub repository,

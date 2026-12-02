@@ -55,15 +55,9 @@ For best results, follow instructions carefully.
 
 ## Success
 
-This workflow is complete when each step above is verified:
-
-1. A GitHub account exists.
-2. A terminal opens in the non-cloud synced **Repos** folder.
-3. File extensions and hidden files are visible.
-4. Each required tool reports a version.
-5. Git reports the configured name and email.
-
-<!-- markdownlint-disable MD013 -->
+- [ ] Get a version from **git**, **code**, and **uv**.
+- [ ] Show your Git name and **noreply** email.
+- [ ] Open a terminal in the **Repos** folder.
 
 <iframe
 width="100%"

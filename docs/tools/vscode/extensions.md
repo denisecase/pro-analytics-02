@@ -1,6 +1,6 @@
 # Adding VS Code Extensions
 
-## 1. Open the Extensions View
+## Step 1. Open the Extensions View
 
 With the project open in VS Code,
 choose: **View / Extensions**
@@ -10,7 +10,7 @@ Or use the keyboard shortcut:
 - Windows/Linux: `Ctrl + Shift + X`
 - macOS: `Cmd + Shift + X`
 
-## 2. Install Extensions
+## Step 2. Install Extensions
 
 Search for and install extensions in the Extensions panel.
 

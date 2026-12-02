@@ -22,7 +22,7 @@ commands predictable.
 
 ## Required Tools
 
-### 1. Git
+### Step 3. Install uv (Python manager)
 
 Download and install Git from the official site:
 <https://git-scm.com/>
@@ -52,7 +52,7 @@ Git is used with GitHub, but they are different.
 
 </details>
 
-### 2. Visual Studio Code
+### Step 2. Install Visual Studio Code (Project Editor)
 
 Download and install Visual Studio Code from:
 <https://code.visualstudio.com/>

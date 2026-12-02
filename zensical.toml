@@ -100,6 +100,7 @@ social = [
 admonition = {} # WHY: Allows shaded blocks see https://github.com/Python-Markdown/markdown/blob/master/docs/extensions/admonition.md
 md_in_html = {} # WHY: Allow Markdown inside HTML blocks when the opening tag includes `markdown`, e.g. <details markdown>...</details>
 pymdownx.superfences = {} # WHY: Enables support for fenced code blocks with syntax highlighting and custom options.
+pymdownx.snippets = { base_path = ["includes"], check_paths = true } # WHY: Reuse authoritative procedures across workflows and fail the build if an included file is missing.
 
 # ============================================================
 # === Plugins ===
@@ -162,16 +163,15 @@ nav = [
         { "Configure Git" = "workflow-a-set-up-machine/05-configure-git.md" },
     ] },
 
-    { "Workflow B. Explore Example Project" = [
+    { "Workflow B. Explore Existing Project" = [
         { "Overview" = "workflow-b-explore-example-project/index.md" },
-        { "Open the example repository" = "workflow-b-explore-example-project/01-open-example-repository.md" },
-        # { "Copy the example repository" = "workflow-b-explore-example-project/02-copy-example-repository.md" },
-        # { "Open VS Code and extensions" = "workflow-b-explore-example-project/03-open-vscode-extensions-maybe-kafka.md" },
-        # { "Set up environment" = "workflow-b-explore-example-project/04-set-up-environment.md" },
-        # { "Set up hooks" = "workflow-b-explore-example-project/git-hooks.md" },
-        # { "Run the project" = "workflow-b-explore-example-project/05-run-project.md" },
+        { "Open the Project Repository" = "workflow-b-explore-example-project/01-open-project-repository.md" },
         { "Read & Understand" = "workflow-b-explore-example-project/02-read-and-understand.md" },
-        { "Identify Techniques" = "workflow-b-explore-example-project/03-identify-techniques.md" },
+        { "Clone the Repository" = "workflow-b-explore-example-project/03-clone-repository.md" },
+        { "Open in VS Code" = "workflow-b-explore-example-project/04-open-project-in-vscode.md" },
+        { "Set Up Environment" = "workflow-b-explore-example-project/05-manage-environment.md" },
+        { "Run & Verify" = "workflow-b-explore-example-project/06-run-and-verify.md" },
+        { "Identify Reusable Techniques" = "workflow-b-explore-example-project/07-identify-techniques.md" },
     ] },
 
     { "Workflow C. Start New Project" = [
