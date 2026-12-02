@@ -113,6 +113,4 @@ This fixes only the most recent commit.
 
 ---
 
-**Next:** [Create the Repos Folder](05-create-repos-folder.md)
-
 [◄ Back to 🟢 Workflow A](index.md)

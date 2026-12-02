@@ -139,7 +139,7 @@ If any command fails, revisit the corresponding installer.
 
 ---
 
-**Next (required):** [Configure Git](04-configure-git.md).
+**Next (required):** [Configure Git](05-configure-git.md).
 Git is not ready until a name and email are set.
 
 [◄ Back to 🟢 Workflow A](index.md)

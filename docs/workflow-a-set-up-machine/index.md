@@ -40,13 +40,13 @@ For best results, **complete each step carefully** and
 ## Steps
 
 1. [Create GitHub Account](01-create-github-account.md)
-2. [View File Extensions and Hidden Files and Folders](02-view-hidden-files-and-extensions.md)
-3. Install Tools (Git, VS Code, uv):
-   [Linux/WSL](03a-linux-install-tools.md) OR
-   [macOS](03b-mac-install-tools.md) OR
-   [Windows](03c-windows-install-tools.md)
-4. [Configure Git with name and email](04-configure-git.md)
-5. [Create **Repos** Folder (for GitHub projects)](05-create-repos-folder.md)
+2. [Create **Repos** Folder (for GitHub projects)](02-create-repos-folder.md)
+3. [View File Extensions and Hidden Files and Folders](03-view-hidden-files-and-extensions.md)
+4. Install Tools (Git, VS Code, uv):
+   [Linux/WSL](04a-linux-install-tools.md) OR
+   [macOS](04b-mac-install-tools.md) OR
+   [Windows](04c-windows-install-tools.md)
+5. [Configure Git with name and email](05-configure-git.md)
 
 Note: Your Repos folder must be in a non-cloud-synced location.
 For best results, follow instructions carefully.
@@ -58,10 +58,10 @@ For best results, follow instructions carefully.
 This workflow is complete when each step above is verified:
 
 1. A GitHub account exists.
-2. File extensions and hidden files are visible.
-3. Each required tool reports a version.
-4. Git reports the configured name and email.
-5. A terminal opens in the non-cloud synced **Repos** folder.
+2. A terminal opens in the non-cloud synced **Repos** folder.
+3. File extensions and hidden files are visible.
+4. Each required tool reports a version.
+5. Git reports the configured name and email.
 
 <!-- markdownlint-disable MD013 -->
 

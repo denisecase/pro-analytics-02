@@ -128,6 +128,15 @@ code --version
 uv --version
 ```
 
+<details markdown class="show-me" open>
+<summary>Show me</summary>
+
+Version numbers may differ.
+
+![Verify tools on Windows](images/verify_tools_windows.png)
+
+</details>
+
 Each command should display a version number.
 If any command fails, revisit the corresponding installer.
 
@@ -160,7 +169,7 @@ such as Apache Kafka, Apache Spark, or Apache Flink.
 
 ---
 
-**Next (required):** [Configure Git](04-configure-git.md).
+**Next (required):** [Configure Git](05-configure-git.md).
 Git is not ready until a name and email are set.
 
 [◄ Back to 🟢 Workflow A](index.md)

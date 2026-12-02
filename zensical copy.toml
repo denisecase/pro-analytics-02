@@ -154,12 +154,12 @@ nav = [
     { "Workflow A. Set Up Machine" = [
         { "Overview" = "workflow-a-set-up-machine/index.md" },
         { "Create GitHub account" = "workflow-a-set-up-machine/01-create-github-account.md" },
-        { "View hidden files and extensions" = "workflow-a-set-up-machine/02-view-hidden-files-and-extensions.md" },
-        { "Install tools (Linux)" = "workflow-a-set-up-machine/03a-linux-install-tools.md" },
-        { "Install tools (macOS)" = "workflow-a-set-up-machine/03b-mac-install-tools.md" },
-        { "Install tools (Windows)" = "workflow-a-set-up-machine/03c-windows-install-tools.md" },
-        { "Configure Git" = "workflow-a-set-up-machine/04-configure-git.md" },
-        { "Create Repos folder" = "workflow-a-set-up-machine/05-create-repos-folder.md" },
+        { "Create Repos folder" = "workflow-a-set-up-machine/02-create-repos-folder.md" },
+        { "View hidden files and extensions" = "workflow-a-set-up-machine/03-view-hidden-files-and-extensions.md" },
+        { "Install tools (Linux)" = "workflow-a-set-up-machine/04a-linux-install-tools.md" },
+        { "Install tools (macOS)" = "workflow-a-set-up-machine/04b-mac-install-tools.md" },
+        { "Install tools (Windows)" = "workflow-a-set-up-machine/04c-windows-install-tools.md" },
+        { "Configure Git" = "workflow-a-set-up-machine/05-configure-git.md" },
     ] },
 
     { "Workflow B. Explore Example Project" = [

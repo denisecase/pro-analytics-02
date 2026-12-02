@@ -20,7 +20,7 @@ On Mac/Linux, use `CMD a` and `CMD c`.
 Clone your new repository into your **Repos** folder.
 
 You should have already
-[Created a Place for All Projects (Repos/)](../workflow-a-set-up-machine/05-create-repos-folder.md).
+[Created a Place for All Projects (Repos/)](../workflow-a-set-up-machine/02-create-repos-folder.md).
 
 ### 2.1. Open a Machine Terminal
 

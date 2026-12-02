@@ -48,7 +48,7 @@ New to this guide? **Start with Workflow A.**
     - **pyproject.toml** conventions are updated.
     - **marimo** notebooks named **app.py** are supported.
     - Use GitHub's **noreply** email when
-      [configuring Git](workflow-a-set-up-machine/04-configure-git.md).
+      [configuring Git](workflow-a-set-up-machine/05-configure-git.md).
 
 ## Need Help?
 

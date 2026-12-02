@@ -69,7 +69,7 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
 
 ### Updated
 
-- Updated `docs\workflow-a-set-up-machine\03b-mac-install-tools.md` to install using native so `uv self update` works.
+- Updated `docs\workflow-a-set-up-machine\04b-mac-install-tools.md` to install using native so `uv self update` works.
 - Updated `.pre-commit-config.yaml`.
 - Updated `pyproject.toml` development dependencies.
 - Updated `.github/dependabot.yml` for automated dependency updates.
