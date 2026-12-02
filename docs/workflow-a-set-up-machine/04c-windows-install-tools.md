@@ -22,7 +22,7 @@ commands predictable.
 
 ## Required Tools
 
-### Step 3. Install uv (Python manager)
+### Step 1. Install Git (Version Control System)
 
 Download and install Git from the official site:
 <https://git-scm.com/>
@@ -73,7 +73,7 @@ directly from the terminal.
 
 </details>
 
-### 3. uv (Python environment and dependency manager)
+### Step 3. Install uv (Python manager)
 
 Install **uv** using the official Windows method:
 <https://docs.astral.sh/uv/getting-started/installation/>
