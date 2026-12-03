@@ -43,7 +43,7 @@ can experiment with and use to solve new problems.
 4. [Clone Your New Repository](04-clone-repo-to-local.md)
 5. [Open the Project in VS Code](05-open-vscode-extensions-maybe-kafka.md)
 6. [Customize README.md](06-customize-readme.md)
-7. [⭐Git Add-Commit-Push to GitHub](git-add-commit-push.md)
+7. [⭐Git Add-Commit-Push to GitHub](07-git-add-commit-push.md)
 
 ## Review and Take Ownership of the Project Code
 
@@ -57,7 +57,7 @@ to indicate that this project will hold **your** custom work.
 3. [Install and Run Git Hooks](10-git-hooks.md)
 4. [Take Ownership of Code Files](11-customize-code-files.md)
 5. [Run & Verify](12-run-project.md)
-6. [⭐Git Add-Commit-Push to GitHub](git-add-commit-push.md)
+6. [⭐Git Add-Commit-Push to GitHub](13-git-add-commit-push.md)
 
 ---
 
