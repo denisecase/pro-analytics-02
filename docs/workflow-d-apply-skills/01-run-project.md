@@ -88,7 +88,15 @@ but examples are typically offered as working foundations for your own custom pr
 
 ## Step 8. Run, Check, and Save
 
---8<-- "run-check-save.md"
+--8<-- "run-check.md"
+
+Save your work to GitHub:
+
+```shell
+git add -A
+git commit -m "Baseline: project runs"
+git push -u origin main
+```
 
 ## Verification
 

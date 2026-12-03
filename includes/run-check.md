@@ -22,15 +22,6 @@ uv run ruff format .
 uv run ty check
 uv run python -m pytest
 uv run python -m zensical build
-
-# save work
-git add -A
-git commit -m "Baseline: project runs like example"
-git push -u origin main
 ```
-
-A commit can still stop on a real error.
-Read error messages carefully and use all resources available
-to address them.
 
 Skip **pytest** if there is no tests folder.

@@ -28,7 +28,15 @@ are about to be added.
 
 ## Step 4. Run, Check, and Save
 
---8<-- "run-check-save.md"
+--8<-- "run-check.md"
+
+Save your work to GitHub, changing the words in <angle brackets>:
+
+```shell
+git add -A
+git commit -m "Verified initial custom project: <describe new problem or data>"
+git push -u origin main
+```
 
 ## Verification
 

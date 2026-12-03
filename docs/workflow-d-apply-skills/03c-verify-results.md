@@ -64,7 +64,15 @@ of docs/index.md.
 
 ## Step 6. Run, Check, and Save
 
---8<-- "run-check-save.md"
+--8<-- "run-check.md"
+
+Save your work to GitHub:
+
+```shell
+git add -A
+git commit -m "Custom project results visible and described."
+git push -u origin main
+```
 
 ## Verification
 

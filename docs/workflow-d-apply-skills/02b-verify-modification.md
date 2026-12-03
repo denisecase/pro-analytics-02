@@ -41,7 +41,15 @@ Add to the notes:
 
 ## Step 5. Run, Check, and Save
 
---8<-- "run-check-save.md"
+--8<-- "run-check.md"
+
+Save your work to GitHub, changing the words in <angle brackets>:
+
+```shell
+git add -A
+git commit -m "Technical modification: <what changed>"
+git push -u origin main
+```
 
 ## Verification
 
