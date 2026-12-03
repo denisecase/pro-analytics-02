@@ -15,6 +15,8 @@ import re
 import tomllib
 from typing import Any, TypedDict
 
+from markdown import Markdown
+
 
 class GuidePage(TypedDict):
     """Documentation page available to the assistant."""
@@ -105,6 +107,15 @@ def build_guide_context(
         raise FileNotFoundError(f"Documentation directory not found: {docs_dir}")
 
     pages: list[GuidePage] = []
+    markdown = Markdown(
+        extensions=["pymdownx.snippets"],
+        extension_configs={
+            "pymdownx.snippets": {
+                "base_path": [str(docs_dir.resolve().parent / "includes")],
+                "check_paths": True,
+            }
+        },
+    )
 
     sources = sorted(
         (
@@ -128,6 +139,8 @@ def build_guide_context(
             continue
 
         content = remove_front_matter(source_path.read_text(encoding="utf-8-sig"))
+        markdown.reset()
+        content = "\n".join(markdown.preprocessors["snippet"].run(content.splitlines()))
 
         if not content:
             continue

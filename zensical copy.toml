@@ -1,7 +1,7 @@
 # ============================================================
 # zensical.toml (ALL-PY-REPOS)
 # ============================================================
-# Updated: 2026-10-11
+# Updated: 2026-12-02
 #
 # WHAT: A configuration file for building a professional project website.
 #       Zensical converts Markdown documentation into a navigable website.
@@ -76,65 +76,6 @@ extra_javascript = [
 ]
 
 # ============================================================
-# === CUSTOM EXTRA ANALYTICS ===
-# ============================================================
-
-[project.extra.analytics]
-# WHY: Configure Google Analytics for the documentation site.
-# analytics.google.com / denisecase.github.io / property = Denise Case (GitHub Pages) - GA4
-# Analytics / Admin (lower left corner) / Property Settings
-# / Data collection and modification / Data streams
-# / Web stream details / Measurement ID
-provider = "google"
-property = "G-E2DY1M4TB4"
-
-
-
-[project.extra]
-# WHY: Social links provide easy access to project repositories and profiles.
-social = [
-    {icon = "fontawesome/brands/github", link = "https://github.com/denisecase/pro-analytics-02" },
-]
-
-[project.markdown_extensions]
-admonition = {} # WHY: Allows shaded blocks
-md_in_html = {} # WHY: Allow Markdown inside HTML blocks when the opening tag includes `markdown`, e.g. <details markdown>...</details>
-pymdownx.superfences = {} # WHY: Enables support for fenced code blocks with syntax highlighting and custom options.
-pymdownx.snippets = { base_path = ["includes"], check_paths = true } # WHY: Reuse authoritative procedures across workflows and fail the build if an included file is missing.
-
-# ============================================================
-# === Plugins ===
-# ============================================================
-
-[project.plugins.mkdocstrings.handlers.python]
-paths = ["src"] # WHY: MkDocstrings auto-generates documentation from code; this points it to the source code directory.
-
-[project.plugins.mkdocstrings.handlers.python.options]
-docstring_style = "google" # WHY: Google style docstrings are widely used and supported by many tools.
-show_source = true # WHY: Showing source code can help users understand implementation details.
-show_root_heading = true # WHY: Displaying the root heading provides context for the documentation structure.
-show_root_toc_entry = true # WHY: Including the root in the table of contents helps users navigate the documentation.
-show_signature_annotations = true # WHY: Displaying type annotations in function signatures improves clarity and understanding of the code's expected inputs and outputs.
-separate_signature = true # WHY: Separating the signature from the description enhances readability and comprehension of the documentation.
-show_submodules = true # WHY: Including submodules in the documentation provides a complete view of the codebase and its structure.
-
-[project.plugins.search]
-lang = "en" # WHY: Search plugin provides instant search functionality for documentation.
-
-[project.theme]
-# SEE: https://zensical.org/docs/setup/navigation/#instant-navigation-zensicaltoml
-features = [
-    "navigation.expand", # WHY: Expandable navigation helps users focus on relevant sections.
-    "navigation.indexes", # WHY: Indexes provide an overview of documentation structure.
-    "navigation.path", # WHY: Path navigation helps users understand location.
-    "navigation.prune", # WHY: Pruning simplifies navigation.
-    "navigation.top", # WHY: Add a back-to-top button.
-    "navigation.tracking", # WHY: Track documentation navigation behavior.
-    "toc.follow", # WHY: Keep table of contents in sync with the current page.
-    "toc.integrate", # WHY: Integrate table of contents into navigation.
-]
-
-# ============================================================
 # === Navigation ===
 # ============================================================
 # Zensical automatically creates the website navigation menu from the
@@ -176,25 +117,22 @@ nav = [
 
     { "Workflow C. Start New Project" = [
         { "Overview" = "workflow-c-start-new-project/index.md" },
-        { "Plan your problem and data" = "workflow-c-start-new-project/01-choose-your-problem.md" },
-        { "Create your custom GitHub repository" = "workflow-c-start-new-project/02-start-in-github.md" },
+        { "Plan your custom project" = "workflow-c-start-new-project/01-choose-your-problem.md" },
+        { "Create your new GitHub repository" = "workflow-c-start-new-project/02-start-in-github.md" },
         { "Configure repository settings" = "workflow-c-start-new-project/03-configure-repo-settings.md" },
-        { "Clone your custom repository" = "workflow-c-start-new-project/04-clone-repo-to-local.md" },
+        { "Clone your new repository" = "workflow-c-start-new-project/04-clone-repo-to-local.md" },
         { "Open VS Code and extensions" = "workflow-c-start-new-project/05-open-vscode-extensions-maybe-kafka.md" },
         { "Customize README.md" = "workflow-c-start-new-project/06-customize-readme.md" },
         { "Git add-commit-push" = "workflow-c-start-new-project/git-add-commit-push.md" },
-        { "Customize pyproject.toml and configuration files" = "workflow-c-start-new-project/create-pyproject.md" },
-        { "Review and customize Python source code" = "workflow-c-start-new-project/customize-src.md" },
-        { "Review and customize tests" = "workflow-c-start-new-project/customize-tests.md" },
-        { "Review GitHub Actions and CI/CD" = "workflow-c-start-new-project/review-github-actions.md" },
+        { "Review project configuration" = "workflow-c-start-new-project/create-pyproject.md" },
         { "Set up environment" = "workflow-c-start-new-project/manage-environment.md" },
-        { "Set up hooks" = "workflow-c-start-new-project/git-hooks.md" },
-        { "Git add-commit-push" = "workflow-c-start-new-project/git-add-commit-push.md" },
+        { "Install and run Git hooks" = "workflow-c-start-new-project/git-hooks.md" },
+        { "Take ownership of code files" = "workflow-c-start-new-project/customize-code-files.md" },
     ] },
 
     { "Workflow D. Apply Skills" = [
         { "Overview" = "workflow-d-apply-skills/index.md" },
-        { "1. Create project (work like the example)" = "workflow-d-apply-skills/21-create-project.md" },
+        { "1. Create project (works like the example)" = "workflow-d-apply-skills/run-project.md" },
         { "2. Make technical modification" = "workflow-d-apply-skills/make-technical-modification.md" },
         { "2. Verify modification" = "workflow-d-apply-skills/verify-modification.md" },
         { "3. Apply skills to a new problem" = "workflow-d-apply-skills/apply-example-skills.md" },
@@ -308,4 +246,64 @@ nav = [
             { "Python language" = "glossary/python/python-language.md" },
         ] },
     ] },
+]
+
+
+# ============================================================
+# === CUSTOM EXTRA ANALYTICS ===
+# ============================================================
+
+[project.extra.analytics]
+# WHY: Configure Google Analytics for the documentation site.
+# analytics.google.com / denisecase.github.io / property = Denise Case (GitHub Pages) - GA4
+# Analytics / Admin (lower left corner) / Property Settings
+# / Data collection and modification / Data streams
+# / Web stream details / Measurement ID
+provider = "google"
+property = "G-E2DY1M4TB4"
+
+
+
+[project.extra]
+# WHY: Social links provide easy access to project repositories and profiles.
+social = [
+    {icon = "fontawesome/brands/github", link = "https://github.com/denisecase/pro-analytics-02" },
+]
+
+[project.markdown_extensions]
+admonition = {} # WHY: Allows shaded blocks see https://github.com/Python-Markdown/markdown/blob/master/docs/extensions/admonition.md
+md_in_html = {} # WHY: Allow Markdown inside HTML blocks when the opening tag includes `markdown`, e.g. <details markdown>...</details>
+pymdownx.superfences = {} # WHY: Enables support for fenced code blocks with syntax highlighting and custom options.
+pymdownx.snippets = { base_path = ["includes"], check_paths = true } # WHY: Reuse authoritative procedures across workflows and fail the build if an included file is missing.
+
+# ============================================================
+# === Plugins ===
+# ============================================================
+
+[project.plugins.mkdocstrings.handlers.python]
+paths = ["src"] # WHY: MkDocstrings auto-generates documentation from code; this points it to the source code directory.
+
+[project.plugins.mkdocstrings.handlers.python.options]
+docstring_style = "google" # WHY: Google style docstrings are widely used and supported by many tools.
+show_source = true # WHY: Showing source code can help users understand implementation details.
+show_root_heading = true # WHY: Displaying the root heading provides context for the documentation structure.
+show_root_toc_entry = true # WHY: Including the root in the table of contents helps users navigate the documentation.
+show_signature_annotations = true # WHY: Displaying type annotations in function signatures improves clarity and understanding of the code's expected inputs and outputs.
+separate_signature = true # WHY: Separating the signature from the description enhances readability and comprehension of the documentation.
+show_submodules = true # WHY: Including submodules in the documentation provides a complete view of the codebase and its structure.
+
+[project.plugins.search]
+lang = "en" # WHY: Search plugin provides instant search functionality for documentation.
+
+[project.theme]
+# SEE: https://zensical.org/docs/setup/navigation/#instant-navigation-zensicaltoml
+features = [
+    "navigation.expand", # WHY: Expandable navigation helps users focus on relevant sections.
+    "navigation.indexes", # WHY: Indexes provide an overview of documentation structure.
+    "navigation.path", # WHY: Path navigation helps users understand location.
+    "navigation.prune", # WHY: Pruning simplifies navigation.
+    "navigation.top", # WHY: Add a back-to-top button.
+    "navigation.tracking", # WHY: Track documentation navigation behavior.
+    "toc.follow", # WHY: Keep table of contents in sync with the current page.
+    "toc.integrate", # WHY: Integrate table of contents into navigation.
 ]

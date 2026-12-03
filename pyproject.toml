@@ -51,6 +51,8 @@ dev = [
 
 docs = [
     # REQ.DOCS.DEPS: Standard tools for generating project documentation.
+    "Markdown",            # WHY: Support Markdown processing for guide assistant context.
+    "pymdown-extensions",  # WHY: Expand shared Markdown snippets for guide assistant context.
     "mkdocstrings[python]", # WHY: Generate API documentation from Python docstrings.
     "zensical",             # WHY: Build the project documentation website.
 ]
