@@ -86,6 +86,37 @@ the intent is for you to use the example and make it your own project.
 You can preserve credit (and blame) as you like,
 but examples are typically offered as working foundations for your own custom projects.
 
+## Step 8. Run, Check, and Save
+
+Run the project using the command in your project README.md.
+Keep a copy of the output as your **baseline** to compare against.
+
+Then run these in the VS Code terminal, one at a time:
+
+```shell
+git add -A
+uvx prek run --all-files
+# repeat if changes were made
+uvx prek run --all-files
+
+uv run ruff check . --fix
+uv run ruff format .
+
+uv run ty check
+uv run python -m pytest
+uv run python -m zensical build
+
+git add -A
+git commit -m "Baseline: project runs like example"
+git push -u origin main
+```
+
+A commit can still stop on a real error.
+Read error messages carefully and use all resources available
+to address them.
+
+Skip **pytest** if there is no tests folder.
+
 ## Verification
 
 - [ ] pyproject.toml has the project's own name, description, and author,
