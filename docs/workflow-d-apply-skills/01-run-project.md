@@ -1,6 +1,6 @@
-# 🟣 Get the Example Running
+# 🟣 Get the Project Running
 
-> Ensure the example still runs in your repository.
+> Ensure the project runs as expected.
 
 ## Step 1. Check the Workspace
 
@@ -95,5 +95,7 @@ but examples are typically offered as working foundations for your own custom pr
 - [ ] Repository and documentation links refer to **your** repository.
 
 ---
+
+**Next:** [Make a Technical Modification](02a-make-technical-modification.md)
 
 [◄ Back to 🟣 Workflow D](index.md)

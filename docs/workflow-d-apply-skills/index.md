@@ -22,7 +22,7 @@ to produce meaningful results for a different problem.
 
 </details>
 
-Be sure you have completed
+IMPORTANT: Be sure you have completed
 [Workflow C: Start New Project](../workflow-c-start-new-project/)
 successfully before beginning.
 
@@ -40,12 +40,14 @@ Make your own analytical decisions.
 Explain what you changed, why you changed it,
 and what the results show.
 
-| Progression                       | Change the project                                                  | Commit that evidences it                        |
-| --------------------------------- | ------------------------------------------------------------------- | ----------------------------------------------- |
-| 1. Project works like the example | [Run the Project](run-project.md)                                   | `Baseline: project runs like the example`       |
-| 2. Change a bit                   | [Make a Technical Modification](make-technical-modification.md)     | `Modified: <what changed> because <why>`        |
-| 3. Apply to a new problem         | [Apply the Example to a Different Problem](apply-example-skills.md) | `Applied: <new problem or data> for <question>` |
-| 3. (continued) Report the results | [Verify Results and Visuals](verify-results.md)                | `Results are visible and narrated`             |
+| Progression                       | Change the project                                                      | Commit Evidence                             |
+| --------------------------------- | ----------------------------------------------------------------------- | ----------------------------------------------- |
+| 1. Project works like example     | [Run the Project](01-run-project.md)                                    | `Baseline: project runs like example`           |
+| 2a. First modification experiment | [Make a Technical Modification](02a-make-technical-modification.md)     | Commit after 2b                                 |
+| 2b. Verify it                     | [Run and Verify the Modification](02b-verify-modification.md)           | `Modified: <what changed> because <why>`        |
+| 3a. Apply to new problem          | [Apply the Example to a Different Problem](03a-apply-example-skills.md) | Commit after 3b                                 |
+| 3b. Verify it                     | [Run and Verify the New Problem](03b-verify-new-problem.md)             | `Applied: <new problem or data> for <question>` |
+| 3c. Report the results            | [Verify Results and Visuals](03c-verify-results.md)                     | `Results are visible and narrated`              |
 
 ## The Usual Loop
 
@@ -54,16 +56,16 @@ Workflow C established the project environment and installed the Git hooks.
 As you develop your project, use the commands in your project README.md.
 Repeat the usual loop after making each change:
 
-1. [Manage the Environment](manage-environment.md) - as needed when dependencies change.
-2. [Run Git Hooks](git-hooks.md) - check the changed files.
-3. [Run the Project](run-project.md) - verify the project runs and produces expected output.
-4. [Do Chores](run-chores.md) - run the project quality checks.
-5. [⭐Git Add-Commit-Push to GitHub](git-add-commit-push.md) - use a commit message that communicates what changed and why.
+1. [Manage the Environment](L01-manage-environment.md) - as needed when dependencies change.
+2. [Run Git Hooks](L02-git-hooks.md) - check the changed files.
+3. [Run the Project](L03-run-project.md) - verify the project runs and produces expected output.
+4. [Do Chores](L04-run-chores.md) - run the project quality checks.
+5. [⭐Git Add-Commit-Push to GitHub](L05-git-add-commit-push.md) - use a commit message that communicates what changed and why.
 
 Verify with the matching page before each commit:
-[modification](verify-modification.md),
-[new problem](verify-new-problem.md),
-[results](verify-results.md).
+[modification](02b-verify-modification.md),
+[new problem](03b-verify-new-problem.md),
+[results](03c-verify-results.md).
 
 ## Your Thinking, Displayed in Code and Commits
 

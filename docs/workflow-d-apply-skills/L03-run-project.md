@@ -8,4 +8,6 @@ IMPORTANT: Your project environment was set up during Workflow C.
 
 ---
 
+**Next:** [Do Chores](L04-run-chores.md)
+
 [◄ Back to 🟣 Workflow D](index.md)

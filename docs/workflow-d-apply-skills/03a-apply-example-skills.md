@@ -42,7 +42,6 @@ Change only what the new problem requires.
 ## Step 3. Adapt the Project
 
 Make changes in small steps and run after each one.
-See [Run Your Project](run-project.md).
 Fix one error at a time.
 
 ## Step 4. Record Decisions
@@ -61,5 +60,7 @@ and **Methods and Settings** sections of docs/index.md.
 - [ ] Each change made for the new problem is recorded with its reason.
 
 ---
+
+**Next:** [Run and Verify the New Problem](03b-verify-new-problem.md)
 
 [◄ Back to 🟣 Workflow D](index.md)

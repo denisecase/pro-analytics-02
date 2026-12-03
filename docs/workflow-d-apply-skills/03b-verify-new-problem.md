@@ -5,7 +5,6 @@
 ## Step 1. Run End to End
 
 Run the whole project, not just part of it.
-See [Run Your Project](run-project.md).
 
 ## Step 2. Confirm the Results Answer the New Problem
 
@@ -35,5 +34,7 @@ are about to be added.
 - [ ] `git status` lists only expected files.
 
 ---
+
+**Next:** [Verify Results and Visuals](03c-verify-results.md)
 
 [◄ Back to 🟣 Workflow D](index.md)

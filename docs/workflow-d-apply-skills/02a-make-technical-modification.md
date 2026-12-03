@@ -56,4 +56,6 @@ clearly is a valuable (and expected) skill.
 
 ---
 
+**Next:** [Run and Verify the Modification](02b-verify-modification.md)
+
 [◄ Back to 🟣 Workflow D](index.md)

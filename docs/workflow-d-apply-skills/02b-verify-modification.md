@@ -5,7 +5,6 @@
 ## Step 1. Run the Project
 
 Run the project the same way as before.
-See [Run Your Project](run-project.md).
 
 ## Step 2. Compare to the Baseline
 
@@ -47,5 +46,7 @@ Add to the notes:
 - [ ] The observed effect and its match to the prediction are recorded.
 
 ---
+
+**Next:** [Apply the Example to a Different Problem](03a-apply-example-skills.md)
 
 [◄ Back to 🟣 Workflow D](index.md)

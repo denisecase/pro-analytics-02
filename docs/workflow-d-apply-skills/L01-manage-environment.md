@@ -8,4 +8,6 @@ The project repository should be open in VS Code before continuing.
 
 ---
 
+**Next:** [Run Git Hooks](L02-git-hooks.md)
+
 [◄ Back to 🟣 Workflow D](index.md)
