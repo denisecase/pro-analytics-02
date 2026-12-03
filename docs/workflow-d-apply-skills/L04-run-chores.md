@@ -16,17 +16,20 @@ uv run python -m zensical build
 - **Ruff:** Formats code and identifies common programming problems.
 - **ty:** Checks Python types.
 - **pytest:** Runs automated tests, when available.
-  Skip the `pytest` command in projects with no `tests` folder.
+  Skip the `pytest` command if the project does NOT have a `tests` folder.
+- **Zensical:** Builds the documentation site.
 
 Review and address reported issues before continuing.
 
-## Step 4. Build Documentation (If Applicable)
+## Preview Documentation Website Locally (Optional)
 
 For projects using Zensical to build an associated project
-documentation site, run:
+documentation site, we can host the documentation locally
+so we can preview and debug it.
+
+To start a local version, run:
 
 ```shell
-uv run python -m zensical build
 uv run python -m zensical serve
 ```
 

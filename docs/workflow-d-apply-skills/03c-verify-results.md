@@ -62,6 +62,10 @@ These notes fill the **Verification**, **Results**, **Observations**,
 **Interpretation and Insights**, and **Limitations** sections
 of docs/index.md.
 
+## Step 6. Run, Check, and Save
+
+--8<-- "run-check-save.md"
+
 ## Verification
 
 - [ ] A second run produced the same results (or the expected variation).

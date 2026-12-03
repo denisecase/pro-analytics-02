@@ -26,6 +26,10 @@ Confirm the changed files are the ones expected,
 and that no environment folders, caches, or other generated files
 are about to be added.
 
+## Step 4. Run, Check, and Save
+
+--8<-- "run-check-save.md"
+
 ## Verification
 
 - [ ] The project runs from start to finish without errors.

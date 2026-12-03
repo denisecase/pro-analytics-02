@@ -39,6 +39,10 @@ Add to the notes:
 - whether it matched the prediction
 - anything unexpected
 
+## Step 5. Run, Check, and Save
+
+--8<-- "run-check-save.md"
+
 ## Verification
 
 - [ ] The modified project runs without errors.
