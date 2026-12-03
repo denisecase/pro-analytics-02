@@ -25,7 +25,7 @@ terminals, file paths, and repositories.
 (requires Google / gmail login)
 
 <iframe
-style="width: 90%; aspect-ratio: 963 / 542; height: auto; border: none;"  src="https://www.youtube.com/embed/dPbuMtCD1kY"
+style="width: 90%; aspect-ratio: 963 / 542; height: auto; border: none;"  src="https://www.youtube.com/embed/CsgDBHxhNs4"
 title="Professional Python: Applied Computing Foundations"
 frameborder="0"
 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
