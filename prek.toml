@@ -45,7 +45,7 @@
 # OPTIONAL RECOMMENDED INSTALL AND UPDATE:
 #
 #   uvx prek install --force
-#   uvx prek update
+#   uvx prek update --freeze --cooldown-days 7
 #
 # OPTIONAL RECOMMENDED USAGE (run hooks on all Git-tracked files):
 #

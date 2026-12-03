@@ -20,9 +20,15 @@ For the commit-time workflow and what each check does, see
 ## The Commands
 
 ```shell
+# set up git hooks
 uvx prek install --force
-uvx prek update
+uvx prek update --freeze --cooldown-days 7
 
+# run git hooks to check all files
+git add -A
+uvx prek run --all-files
+
+# repeat if changes were made (try the UP ARROW)
 git add -A
 uvx prek run --all-files
 ```

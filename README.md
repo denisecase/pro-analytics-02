@@ -125,13 +125,16 @@ If successful, you'll see a new `.venv` folder appear in the root project folder
 Install and run git hooks (twice if necessary as shown below):
 
 ```shell
-# set up and run git hooks
+# set up git hooks
 uvx prek install --force
-uvx prek update
+uvx prek update --freeze --cooldown-days 7
 
+# run git hooks to check all files
 git add -A
 uvx prek run --all-files
-# repeat if changes were made (UP ARROW)
+
+# repeat if changes were made (try the UP ARROW)
+git add -A
 uvx prek run --all-files
 ```
 
@@ -142,8 +145,9 @@ verify correct typing, run tests that verify functions are still
 behaving as expected, and build the project docs.
 
 ```shell
-uv run ruff format .
 uv run ruff check . --fix
+uv run ruff format .
+
 uv run ty check
 uv run python -m pytest
 uv run python -m zensical build

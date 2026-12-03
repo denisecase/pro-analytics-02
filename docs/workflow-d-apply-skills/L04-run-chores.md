@@ -4,10 +4,13 @@ Use the project's configured development tools to format,
 check, and test the code:
 
 ```shell
-uv run ruff format .
+# do common chores
 uv run ruff check . --fix
+uv run ruff format .
+
 uv run ty check
 uv run python -m pytest
+uv run python -m zensical build
 ```
 
 - **Ruff:** Formats code and identifies common programming problems.

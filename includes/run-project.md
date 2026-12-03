@@ -78,7 +78,7 @@ Run the documented test command, if available.
 For uv-managed projects using pytest, run:
 
 ```shell
-uv run pytest
+uv run python -m pytest
 ```
 
 Review the test results.

@@ -64,7 +64,7 @@ After setting up the Python environment,
 run pytest from the VS Code terminal in the project root:
 
 ```shell
-uv run pytest
+uv run python -m pytest
 ```
 
 Review the results and investigate any failures.

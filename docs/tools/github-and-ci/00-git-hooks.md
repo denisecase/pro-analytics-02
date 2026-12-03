@@ -7,32 +7,27 @@ Once installed, the Git hook runs automatically when you use `git commit`.
 
 These checks help maintain consistent, reliable projects across Windows, macOS, and Linux.
 
+NOTE: We've recently switched to **prek** from the
+earlier pre-commit for several reasons.
+Prek is written in Rust (like Ruff and ty),
+runs hooks in parallel,
+and is significantly faster than the Python-based pre-commit framework.
+
 ## Set Up Git Hooks
 
 From the project root, open a VS Code terminal and run:
 
 ```shell
+# set up git hooks
 uvx prek install --force
-uvx prek update
-```
+uvx prek update --freeze --cooldown-days 7
 
-We use **uvx** to run prek so we don't have to
-add it to our dependencies in `pyproject.toml` and
-install it locally in each project's Python environment (`.venv`).
-
-Git hooks are configured once per local repository.
-
-To run all configured checks manually:
-
-```shell
+# run git hooks to check all files
 git add -A
 uvx prek run --all-files
-```
 
-Some hooks may modify files.
-If that happens, review the changes, then re-run (UP ARROW):
-
-```shell
+# repeat if changes were made (try the UP ARROW)
+git add -A
 uvx prek run --all-files
 ```
 

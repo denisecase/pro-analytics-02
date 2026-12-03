@@ -20,26 +20,21 @@ Open a VS Code terminal in the project root folder.
 Copy and paste one command at a time, and press **Enter** or **Return** after each:
 
 ```shell
+# set up git hooks
 uvx prek install --force
-uvx prek update
+uvx prek update --freeze --cooldown-days 7
 
+# run git hooks to check all files
+git add -A
+uvx prek run --all-files
+
+# repeat if changes were made (try the UP ARROW)
 git add -A
 uvx prek run --all-files
 ```
 
 If checks automatically modify files,
-**re-run** (try hitting the UP ARROW to repeat a recent command):
-
-```shell
-git add -A
-uvx prek run --all-files
-```
-
-NOTE: We've recently switched to **prek** from the
-earlier pre-commit for several reasons.
-Prek is written in Rust (like Ruff and ty),
-runs hooks in parallel,
-and is significantly faster than the Python-based pre-commit framework.
+**re-run** (try hitting the UP ARROW to repeat a recent command).
 
 For more information, see
 [Git Hooks: Automated Quality Checks](https://denisecase.github.io/pro-analytics-02/tools/github-and-ci/00-git-hooks/).
