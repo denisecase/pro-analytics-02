@@ -34,6 +34,14 @@ uvx prek run --all-files
 The checks are defined in the repository's
 `prek.toml` file.
 
+### About the Update Options
+
+- **--cooldown-days 7** waits until a new version of a check
+  has been out for 7 days before using it.
+  This allows time for problems to be found.
+- **--freeze** records the exact version of each check,
+  so it stays the same until you update again.
+
 ## What Happens at Each Commit
 
 After the hooks are installed, `git commit` automatically runs the configured checks.
@@ -41,9 +49,6 @@ After the hooks are installed, `git commit` automatically runs the configured ch
 - All checks **pass:** Git creates the commit.
 - A check **fixes a file**: Review the changes, git add (stage) them again, and retry the commit.
 - A check **reports an error**: Read the message, correct the problem, and retry.
-
-For more information, see
-[Git Hooks: Automated Quality Checks](https://denisecase.github.io/pro-analytics-02/tools/github-and-ci/00-git-hooks/).
 
 ## After Changes
 
@@ -96,6 +101,19 @@ Use **Ruff** to maintain consistent Python code and identify common programming 
 - **ruff check --fix:** Identify linting problems and automatically correct supported issues.
 
 Ruff uses the project's `pyproject.toml` configuration.
+
+## Rare Case: Skipping Local Checks
+
+If you cannot resolve an issue after reviewing the messages,
+you can skip the local checks for one commit:
+
+```shell
+git commit -m "your message here" --no-verify
+```
+
+**Important:** this skips only the checks on your machine.
+GitHub Actions still run after you push,
+so the problem may still need to be fixed.
 
 ## Professional Practice
 

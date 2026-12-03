@@ -7,7 +7,7 @@ for code. -->
 
 Git hooks catch common issues before code is committed and pushed to GitHub.
 Once installed, they run the project's automated checks
-every time `git commit` is used.
+every time **git commit** is used.
 
 A newly-cloned repository does not include installed hooks,
 so install them for each local copy.
@@ -41,8 +41,21 @@ For more information, see
 
 ## Verification
 
-- [ ] `uvx prek install --force` completes without an error
-- [ ] `uvx prek run --all-files` finishes with all checks passing
+- [ ] **uvx prek install --force** completes without an error
+- [ ] **uvx prek run --all-files** finishes with all checks passing
+
+<details markdown>
+<summary>If checks fail</summary>
+
+Failed checks are a normal part of the work, and most can be fixed.
+
+1. Read the message. It often names the file and line.
+2. Fix the problem, then run the checks again.
+3. If you are still stuck, ask for help.
+   Include your operating system, the step you are on,
+   the exact error text, a screenshot, and what you have tried.
+
+</details>
 
 <details markdown>
 <summary>If Git hooks cannot be installed</summary>
@@ -53,17 +66,14 @@ You can continue working without installing the hooks.
 Run the configured checks manually when possible:
 
 ```shell
+git add -A
 uvx prek run --all-files
 ```
 
-Required project checks must still pass before work is considered complete.
+If that does not run either, commit and push,
+then read the results on the GitHub **Actions** tab
+and fix anything reported.
 
-</details>
-
-<details markdown>
-<summary>If checks fail</summary>
-
-Checks may fail on restricted machines where Git hooks cannot be installed.
-If this occurs, it is safe to skip them and continue with the project.
+Required project checks must pass before work is considered complete.
 
 </details>
