@@ -1,4 +1,4 @@
-# Windows: "Smart" App Control Blocks python.exe
+# Help Windows "Smart" App Control Blocks python.exe
 
 ## Issue
 

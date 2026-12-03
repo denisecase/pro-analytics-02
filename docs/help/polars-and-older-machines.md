@@ -1,4 +1,4 @@
-# Polars and Older Machines
+# Help Polars and Older Machines
 
 Polars is a modern DataFrame library designed for high-performance data processing.
 It is implemented in **Rust** and uses compiled native code and

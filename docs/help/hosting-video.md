@@ -1,4 +1,4 @@
-# Hosting a Video on GitHub Using HTML5 and GitHub Pages
+# Help Hosting a Video on GitHub Using HTML5 and GitHub Pages
 
 > How to host a video file in a GitHub repository using HTML5 and GitHub Pages.
 

@@ -3,8 +3,7 @@
 ## VS Code Navigation
 
 - **Explorer (files):** Use the Explorer icon on the left to browse files and folders.
-- **Open file quickly:** Use `Ctrl+P` (or `Cmd+P`) to search and open a file by name.
-- **Command Palette:** Use `Ctrl+Shift+P` (or `Cmd+Shift+P`) to access any VS Code command.
+- **View / Command Palette:** Use `Ctrl+Shift+P` (or `Cmd+Shift+P`) to access any VS Code command.
 
 ## VS Code Terminal Tips
 
@@ -29,9 +28,9 @@ Review changes carefully and prefer smaller, incremental edits.
 If Python features do not behave correctly (linting, imports, type hints),
 the interpreter may not be set to the project environment.
 
-- Open the Command Palette
-- Select **Python: Select Interpreter**
-- Choose the interpreter inside this project `.venv` folder
+- From the VS Code menu, select **View / Command Palette**.
+- Type and choose **Python: Select Interpreter**.
+- Choose the interpreter inside the project's .venv folder.
 - If things still look wrong, run **Developer: Reload Window**
 
 Tip: The selected interpreter typically appears in the

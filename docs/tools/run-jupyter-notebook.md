@@ -55,8 +55,10 @@ Open the notebook in VS Code. The file will have a .ipynb extension.
 3. If not prompted:
    - Click the **Kernel Selector** in the top-right corner.
    - Choose the interpreter labeled with your project name and path.
-   - Or open the Command Palette (`Ctrl Shift P` / `Cmd Shift P`)
-     and run: **Python: Select Interpreter**, then pick your `.venv`.
+   - OR
+   - From the VS Code menu, select **View / Command Palette**.
+   - Type and choose: **Python: Select Interpreter**.
+   - Choose the interpreter inside the project's .venv folder.
 
 ## Task 2. Start and Run the Notebook
 

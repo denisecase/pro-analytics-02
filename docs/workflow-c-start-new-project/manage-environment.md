@@ -102,7 +102,7 @@ Verify:
 
 If Windows reports: **An Application Control policy has blocked this file.**
 or reports that **python.exe** was blocked, see:
-[Windows: Smart App Control Blocks python.exe](https://denisecase.github.io/pro-analytics-02/help/04-windows-smart-app-control-python/).
+[Windows: Smart App Control Blocks python.exe](https://denisecase.github.io/pro-analytics-02/help/windows-smart-app-control-python/).
 This is a Windows security-policy issue that happens on some machines.
 
 </details>
@@ -111,9 +111,9 @@ This is a Windows security-policy issue that happens on some machines.
 
 ### Ensure VS Code uses the project .venv/
 
-1. Open the Command Palette (menu: View / Command Palette, or Ctrl+Shift+P)
-2. Type and choose: Python: Select Interpreter
-3. Choose the interpreter inside this project's .venv folder
+1. From the VS Code menu, select **View / Command Palette**.
+2. Type and choose: **Python: Select Interpreter**.
+3. Choose the interpreter inside the project's .venv folder.
 
 ![Choose Python: Select Interpreter](../images/Python-Select-Interpreter.png)
 
@@ -121,8 +121,8 @@ This is a Windows security-policy issue that happens on some machines.
 
 ### Reload VS Code
 
-1. Open the Command Palette (same as before).
-2. Type or choose: Developer: Reload Window
+1. From the VS Code menu, select **View / Command Palette**.
+2. Type or choose: **Developer: Reload Window**.
 
 ## Step 3 Verification
 

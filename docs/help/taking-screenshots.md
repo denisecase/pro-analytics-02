@@ -1,4 +1,4 @@
-# Taking Screenshots
+# Help Taking Screenshots
 
 ## Screenshots on Mac
 
