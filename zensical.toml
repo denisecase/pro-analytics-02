@@ -72,7 +72,7 @@ extra_javascript = [
     "javascripts/concept-quiz.js", # CUSTOM: adds optional Concept Quiz functionality to pages.
     "javascripts/view-analytics.js", # CUSTOM: adds optional View Analytics functionality to pages.
     "javascripts/ai-assistant.js", # CUSTOM: adds optional AI Assistant functionality to pages.
-    "javascripts/show-me.js", # CUSTOM: adds a Hide help switch for Show me blocks.]
+    "javascripts/show-me.js", # CUSTOM: adds a Hide help switch for Show me blocks.
 ]
 
 # ============================================================
@@ -92,6 +92,15 @@ extra_javascript = [
 nav = [
     { "Home" = "index.md" },
     { "Learning Philosophy" = "learning-philosophy.md" },
+
+    { "Applied Computing Foundations" = [
+        { "Overview" = "foundations/index.md" },
+        { "Know Your Computer" = "foundations/01-know-your-computer.md" },
+        { "Files and Folders" = "foundations/02-files-and-folders.md" },
+        { "Working with Terminals" = "foundations/03-terminals.md" },
+        { "Git and GitHub" = "foundations/04-git_and_github.md" },
+        { "Concepts" = "foundations/05-foundations-glossary.md" },
+    ] },
 
     { "Workflow A. Set Up Machine" = [
         { "Overview" = "workflow-a-set-up-machine/index.md" },
@@ -275,7 +284,7 @@ social = [
 [project.markdown_extensions]
 admonition = {} # WHY: Allows shaded blocks see https://github.com/Python-Markdown/markdown/blob/master/docs/extensions/admonition.md
 md_in_html = {} # WHY: Allow Markdown inside HTML blocks when the opening tag includes `markdown`, e.g. <details markdown>...</details>
-pymdownx.superfences = {} # WHY: Enables support for fenced code blocks with syntax highlighting and custom options.
+pymdownx.superfences = { custom_fences = [{ name = "mermaid", class = "mermaid", format = "pymdownx.superfences.fence_code_format" }] } # WHY: Enables support for fenced code blocks with syntax highlighting and custom options, including Mermaid diagrams.
 pymdownx.snippets = { base_path = ["includes"], check_paths = true } # WHY: Reuse authoritative procedures across workflows and fail the build if an included file is missing.
 
 # ============================================================

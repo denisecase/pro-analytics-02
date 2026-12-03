@@ -32,7 +32,7 @@ For best results, **complete each step carefully** and
 
     This guide assumes you can open a terminal and run a command.
     If that is new to you (it often is), start with
-    [**Applied Computing Foundations**](https://denisecase.github.io/applied-computing-foundations/),
+    [**Applied Computing Foundations**](../foundations/index.md),
     a short prerequisite.
 
 ---

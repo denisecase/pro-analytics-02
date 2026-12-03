@@ -31,7 +31,7 @@ is an essential and transferable professional skill.
 !!! prerequisite "⚠️ New to Terminals, Git, or Repositories?"
 
     For an introduction to terminals and basic computing operations, see
-    [**Applied Computing Foundations**](https://denisecase.github.io/applied-computing-foundations/),
+    [**Applied Computing Foundations**](../foundations/index.md),
     a short prerequisite.
 
 !!! prerequisite "⚠️ Get the Machine Ready First"

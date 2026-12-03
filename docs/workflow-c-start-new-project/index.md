@@ -25,7 +25,7 @@ can experiment with and use to solve new problems.
 
     This guide assumes you can open a terminal and run a command.
     If that is new to you (it often is), start with
-    [**Applied Computing Foundations**](https://denisecase.github.io/applied-computing-foundations/),
+    [**Applied Computing Foundations**](../foundations/index.md),
     a short prerequisite.
 
 !!! prerequisite "⚠️ Get Your Machine Ready First"
