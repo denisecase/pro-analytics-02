@@ -1,11 +1,8 @@
 # 🔵 Set Up the Project Environment
 
-> Reproduce the environment required to run the existing project.
+> Set up the Python environment required to run the project.
 
-Review the project requirements and setup instructions.
-
-For projects managed by uv, follow the procedure below.
-For other projects, follow the documented environment setup process.
+The project repository should be open in VS Code before continuing.
 
 --8<-- "manage-environment.md"
 

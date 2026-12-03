@@ -85,4 +85,6 @@ It's part of why I really like VS Code.
 
 ---
 
+**Next:** [Git Add-Commit-Push to GitHub](git-add-commit-push.md)
+
 [◄ Back to 🟠 Workflow C](index.md)

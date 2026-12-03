@@ -14,4 +14,6 @@ In the Streaming Data course:
 
 ---
 
+**Next:** [Customize README.md](06-customize-readme.md)
+
 [◄ Back to 🟠 Workflow C](index.md)

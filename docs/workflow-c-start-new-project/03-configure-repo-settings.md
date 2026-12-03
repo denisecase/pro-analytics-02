@@ -40,4 +40,6 @@ is a valuable skill.
 
 ---
 
+**Next:** [Clone Your New Repository](04-clone-repo-to-local.md)
+
 [◄ Back to 🟠 Workflow C](index.md)

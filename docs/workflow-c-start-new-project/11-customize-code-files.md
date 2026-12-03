@@ -67,4 +67,6 @@ You will progressively implement your custom solution in Workflow D.
 
 ---
 
+**Next:** [Run & Verify](12-run-project.md)
+
 [◄ Back to 🟠 Workflow C](index.md)

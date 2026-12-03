@@ -55,7 +55,8 @@ install extensions manually using the steps below.
 
 ## Extensions NOT Recommended
 
-Some extensions are not recommended if the project uses different tooling.
+Some extensions are listed as NOT recommended
+if they might conflict with project tooling.
 
 <details markdown>
 <summary>OPTIONAL: Adding Extensions Manually</summary>

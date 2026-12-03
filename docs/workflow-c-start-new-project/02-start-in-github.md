@@ -72,4 +72,6 @@ but does not provide complete instructions for building every component from scr
 
 ---
 
+**Next:** [Configure Repository Settings](03-configure-repo-settings.md)
+
 [◄ Back to 🟠 Workflow C](index.md)

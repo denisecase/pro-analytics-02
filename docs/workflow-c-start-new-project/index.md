@@ -52,11 +52,12 @@ review the important project code files, understand their purpose,
 and customize the heading of each source file
 to indicate that this project will hold **your** custom work.
 
-1. [Review project configuration](create-pyproject.md)
-2. [Set up Environment (managed by uv)](manage-environment.md)
-3. [Install and Run Git Hooks](git-hooks.md)
-4. [Take Ownership of Code Files](customize-code-files.md)
-5. [⭐Git Add-Commit-Push to GitHub](git-add-commit-push.md)
+1. [Review project configuration](08-create-pyproject.md)
+2. [Set up Environment (managed by uv)](09-manage-environment.md)
+3. [Install and Run Git Hooks](10-git-hooks.md)
+4. [Take Ownership of Code Files](11-customize-code-files.md)
+5. [Run & Verify](12-run-project.md)
+6. [⭐Git Add-Commit-Push to GitHub](git-add-commit-push.md)
 
 ---
 

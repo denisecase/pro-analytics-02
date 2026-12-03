@@ -9,6 +9,6 @@ and represents the new custom project.
 
 ---
 
-**Next:** [Open the Cloned Repository in VS Code](05-open-vscode-extensions-maybe-kafka.md)
+**Next:** [Open the Project in VS Code](05-open-vscode-extensions-maybe-kafka.md)
 
 [◄ Back to 🟠 Workflow C](index.md)

@@ -124,10 +124,11 @@ nav = [
         { "Open VS Code and extensions" = "workflow-c-start-new-project/05-open-vscode-extensions-maybe-kafka.md" },
         { "Customize README.md" = "workflow-c-start-new-project/06-customize-readme.md" },
         { "Git add-commit-push" = "workflow-c-start-new-project/git-add-commit-push.md" },
-        { "Review project configuration" = "workflow-c-start-new-project/create-pyproject.md" },
-        { "Set up environment" = "workflow-c-start-new-project/manage-environment.md" },
-        { "Install and run Git hooks" = "workflow-c-start-new-project/git-hooks.md" },
-        { "Take ownership of code files" = "workflow-c-start-new-project/customize-code-files.md" },
+        { "Review project configuration" = "workflow-c-start-new-project/08-create-pyproject.md" },
+        { "Set up environment" = "workflow-c-start-new-project/09-manage-environment.md" },
+        { "Install and run Git hooks" = "workflow-c-start-new-project/10-git-hooks.md" },
+        { "Take ownership of code files" = "workflow-c-start-new-project/11-customize-code-files.md" },
+        { "Run & Verify" = "workflow-c-start-new-project/12-run-project.md" },
     ] },
 
     { "Workflow D. Apply Skills" = [

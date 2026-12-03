@@ -11,4 +11,6 @@ Not sure what kind of question to ask? See
 
 ---
 
+**Next:** [Create Your New GitHub Repository](02-start-in-github.md)
+
 [◄ Back to 🟠 Workflow C](index.md)

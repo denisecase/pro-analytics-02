@@ -49,4 +49,6 @@ Open **pyproject.toml** and review its sections.
 
 ---
 
+**Next:** [Set Up the Project Environment](09-manage-environment.md)
+
 [◄ Back to 🟠 Workflow C](index.md)
