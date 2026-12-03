@@ -2,8 +2,7 @@
 
 > Set up the project environment.
 
-Open the project repository in VS Code before continuing.
-Use the dependency-update section only when an update is intended.
+The project repository should be open in VS Code before continuing.
 
 --8<-- "manage-environment.md"
 
