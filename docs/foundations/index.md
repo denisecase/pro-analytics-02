@@ -19,6 +19,14 @@ terminals, file paths, and repositories.
 
 ---
 
+## Optional Resources
+
+[Quick Check](https://notebooklm.link.google/A1VQXAXWViya)
+
+<iframe width="963" height="542" src="https://www.youtube.com/embed/dPbuMtCD1kY" title="Professional Python: Applied Computing Foundations" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+---
+
 **Next:** [🟢 Workflow A: Set Up Machine](../workflow-a-set-up-machine/index.md)
 
 [◄ Back to 🏠 Guide Home](../index.md)
