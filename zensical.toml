@@ -141,11 +141,11 @@ nav = [
         { "3b. Verify new problem" = "workflow-d-apply-skills/03b-verify-new-problem.md" },
         { "3c. Verify results" = "workflow-d-apply-skills/03c-verify-results.md" },
         { "The Development Loop" = [
-            { "Set up environment" = "workflow-d-apply-skills/manage-environment.md" },
-            { "Set up hooks" = "workflow-d-apply-skills/git-hooks.md" },
-            { "Run Python" = "reference/python/running-python.md" },
-            { "Do chores" = "workflow-d-apply-skills/run-chores.md" },
-            { "Git add-commit-push" = "workflow-d-apply-skills/git-add-commit-push.md" },
+            { "Set up environment" = "workflow-d-apply-skills/L01-manage-environment.md" },
+            { "Set up hooks" = "workflow-d-apply-skills/L02-git-hooks.md" },
+            { "Run Python" = "reference/python/L03-running-python.md" },
+            { "Do chores" = "workflow-d-apply-skills/L04-run-chores.md" },
+            { "Git add-commit-push" = "workflow-d-apply-skills/L05-git-add-commit-push.md" },
         ] },
     ] },
 
