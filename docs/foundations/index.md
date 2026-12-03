@@ -32,6 +32,4 @@ allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; pic
 
 ---
 
-**Next:** [🟢 Workflow A: Set Up Machine](../workflow-a-set-up-machine/index.md)
-
 [◄ Back to 🏠 Guide Home](../index.md)
