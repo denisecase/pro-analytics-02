@@ -40,7 +40,7 @@ For best results, **complete each step carefully** and
 ## Steps
 
 1. [Create GitHub Account](01-create-github-account.md)
-2. [Create **Repos** Folder (for GitHub projects)](02-create-repos-folder.md)
+2. [Create **Repos** Folder (for Git projects)](02-create-repos-folder.md)
 3. [View File Extensions and Hidden Files and Folders](03-view-hidden-files-and-extensions.md)
 4. Install Tools (Git, VS Code, uv):
    [Linux/WSL](04a-linux-install-tools.md) OR
