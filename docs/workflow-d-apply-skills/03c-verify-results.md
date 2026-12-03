@@ -37,28 +37,24 @@ Confirm that it:
 
 ## Step 4. Confirm Git Sees the Visual
 
-```shell
-git status
-```
-
-The visual should be listed as a new file.
-If it is not listed, it may be ignored by Git:
+Add the current set of files to git tracking ("stage them") using
 
 ```shell
-git check-ignore -v path/to/visual
+git add -A
 ```
 
-## Step 5. Record for Documentation
+## Step 5. Record Project Results
 
-Keep notes on:
+As you work, record your notes. Include:
 
-- the numeric results and the visual
+- numeric results
+- visuals
 - what the results show (observations)
 - what they mean (interpretation and insights)
 - limitations and assumptions
 - the checks performed and what they showed
 
-These notes fill the **Verification**, **Results**, **Observations**,
+Your notes fill the **Verification**, **Results**, **Observations**,
 **Interpretation and Insights**, and **Limitations** sections
 of docs/index.md.
 
@@ -79,7 +75,6 @@ git push -u origin main
 - [ ] A second run produced the same results (or the expected variation).
 - [ ] A correctness check was performed and recorded.
 - [ ] At least one visual is saved, opens, and is labeled.
-- [ ] `git status` lists the visual as a file to be added.
 - [ ] Results, observations, and limitations are recorded.
 
 ---

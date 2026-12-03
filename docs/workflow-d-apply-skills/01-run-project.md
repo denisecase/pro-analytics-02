@@ -70,9 +70,17 @@ NOTE: Repository Settings / Pages must be set to "GitHub Actions"
 
 If the project includes a `LICENSE` file:
 
-- [ ] Follow the terms of the license for your derived works.
-- [ ] Either delete the file or continue to license the work.
-- [ ] If terms allow, set your name as the author or copyright holder.
+- [ ] Use and modify the example to create your own project.
+- [ ] If retaining MIT-licensed code or substantial portions of it,
+      keep the original copyright and license notices.
+- [ ] Add your name and identify your own contributions.
+
+For material authored in course examples, I grant you permission
+to use, copy, modify, and redistribute it **without** retaining my copyright
+notice or the MIT license file.
+
+Make the project your own and identify your contributions.
+This permission does not change the license terms of third-party material.
 
 If the project includes a `CITATION.cff` file:
 

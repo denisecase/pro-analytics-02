@@ -47,9 +47,8 @@ These notes become the **Custom Modifications** section of docs/index.md.
 ## Verification
 
 - [ ] Exactly one change was made.
-- [ ] `git diff` shows only the intended change.
-- [ ] A prediction was written before the project was run.
-- [ ] The change, the reason, and the prediction are recorded.
+- [ ] `git diff` shows your technical modification.
+- [ ] The change, the reason, and the prediction are recorded in docs/index.md.
 
 Many professional teams use Git and being able to present our contributions
 clearly is a valuable (and expected) skill.

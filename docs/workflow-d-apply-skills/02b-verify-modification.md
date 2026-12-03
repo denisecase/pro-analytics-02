@@ -19,25 +19,23 @@ Compare the new output to the baseline saved before the change.
 - **An error appears:** read the error message starting from the last lines.
   They name the failing file and line.
 
-## Step 3. Undo if Needed
+## Step 3. Fix Any Issues
 
-To discard the uncommitted edits in one file
-and return it to the last commit:
-
-```shell
-git restore path/to/file
-```
-
-**IMPORTANT:** This permanently discards uncommitted edits in that file.
-Run `git diff` first to confirm what will be lost.
+If the project has any errors, use all your resources to try to resolve them,
+including posting in the discussion forum.
+Link to the instructions you are following,
+tell us the step you are on,
+paste any error messages (we may need to copy the text),
+tell us your operating system, and
+provide a screenshot (this can help a lot).
 
 ## Step 4. Record the Observed Effect
 
-Add to the notes:
+When your modification experiment succeeds, add to your notes:
 
-- the observed effect
+- what you observed
 - whether it matched the prediction
-- anything unexpected
+- anything unexpected or any issues encountered and how you resolved them
 
 ## Step 5. Run, Check, and Save
 

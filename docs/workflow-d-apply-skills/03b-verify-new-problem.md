@@ -40,10 +40,9 @@ git push -u origin main
 
 ## Verification
 
-- [ ] The project runs from start to finish without errors.
-- [ ] The outputs address the new problem.
+- [ ] The project runs completely without errors.
+- [ ] Outputs address the new problem.
 - [ ] Visual titles and labels describe the new problem.
-- [ ] `git status` lists only expected files.
 
 ---
 
