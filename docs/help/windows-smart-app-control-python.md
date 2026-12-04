@@ -7,7 +7,7 @@ may block a Python interpreter managed by **uv**.
 The error may include:
 
 ```text
-An Application Control policy has blocked this file.
+An Application Control policy has blocked this file. (os error 4551)
 ```
 
 Windows may display a security notification identifying **python.exe**
@@ -26,11 +26,39 @@ On affected systems, Windows Smart App Control may allow **uv.exe**
 to run but block the separate managed **python.exe** executable.
 **This is a Windows application-control issue.**
 
+## Quick Try
+
+<details markdown>
+<summary>Reinstall Python with uv</summary>
+
+Open a VS Code terminal in the project root folder.
+Copy and paste **one command at a time** and press **Enter** after each.
+If the **.python-version** file shows a number other than **3.14**,
+use that number instead.
+
+```powershell
+uv self update
+uv python uninstall 3.14
+uv python install 3.14
+if (Test-Path .venv) { Remove-Item -Recurse -Force .venv }
+uv lock --upgrade
+uv sync
+uv run python --version
+```
+
+If the last command shows the Python version without an error,
+the steps under **Solution** are not needed.
+
+Other projects that use this version of Python
+may need **uv sync** run again.
+
+</details>
+
 ## Solution
 
 Until Microsoft catches up and allows the **uv**-managed Python on all machines,
-getting this error requires first **installing Python from Python.org**,
-and recreating the project environment with that interpreter.
+if the error remains, **install Python from Python.org**
+and recreate the project environment with that interpreter.
 
 ### Step 1. Install Python
 
@@ -139,7 +167,7 @@ Do not select:
 ## Tell Us When This Occurs
 
 This procedure is only needed when Windows explicitly blocks
- the **uv**-managed Python interpreter.
+the **uv**-managed Python interpreter.
 A separate Python installation is not required unless
 Windows Smart App Control blocks the managed interpreter.
 Report in your course discussion when you encounter this issue.
